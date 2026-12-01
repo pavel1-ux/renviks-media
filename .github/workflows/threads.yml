@@ -1,13 +1,6 @@
-name: Threads — посты (до 5 в день, кроме вс)
+name: Threads — посты (запуск из пульта по времени)
 
 on:
-  schedule:
-    # пн–сб (вс — выходной). Время МСК. GitHub запускает с опозданием, поэтому первый слот стартует в 09:45 и ждёт до 10:15.
-    - cron: '45 6 * * 1-6'    # 10:15 МСК (старт 09:45 + ожидание)
-    - cron: '5 9 * * 1-6'     # ~13:00 МСК
-    - cron: '5 12 * * 1-6'    # ~16:00 МСК
-    - cron: '5 15 * * 1-6'    # ~19:00 МСК
-    - cron: '35 17 * * 1-6'   # ~21:30 МСК (пик активности аудитории)
   push:
     branches: [main]
     paths: ['threads/run-now.txt']   # запуск вручную: записать дату в этот файл
@@ -33,11 +26,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Дождаться 10:15 МСК (первый слот)
-        if: github.event.schedule == '45 6 * * 1-6'
-        run: |
-          target=$(date -u -d "$(date -u +%F) 07:15" +%s); now=$(date -u +%s)
-          if [ $target -gt $now ]; then echo "Жду $((target-now)) с"; sleep $((target-now)); fi
       - name: Опубликовать
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
