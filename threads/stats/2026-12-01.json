@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01 16:30",
+ "date": "2026-12-01 17:00",
  "posts": [
   {
    "id": "18455178982132216",
@@ -8,7 +8,7 @@
    "text": "Ванная: 4 вещи, которые проверяют ДО плитки 👇",
    "timestamp": "2026-12-01T13:00:51+0000",
    "topic_tag": "Ремонт",
-   "views": 7,
+   "views": 13,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -22,7 +22,7 @@
    "text": "Что вас больше всего раздражает в квартире после ремонта?\n\nУ нас в лидерах розетки не там, где нужно. Пишите свой вариант — соберём список, о чём думать заранее.",
    "timestamp": "2026-12-01T09:12:12+0000",
    "topic_tag": "Ремонт",
-   "views": 24,
+   "views": 26,
    "likes": 2,
    "replies": 0,
    "reposts": 0,
@@ -50,7 +50,7 @@
    "text": "Ремонт в новостройке начинают не с выбора плитки, а с трёх вопросов:\n\n— где будет стоять мебель\n— где и какой нужен свет\n— сколько розеток и где\n\nВсё остальное — потом. Эти три вещи определяют черновой этап.",
    "timestamp": "2026-11-30T18:32:12+0000",
    "topic_tag": "Ремонт",
-   "views": 220,
+   "views": 221,
    "likes": 10,
    "replies": 8,
    "reposts": 0,
@@ -78,7 +78,7 @@
    "text": "Работаете по дизайн-проекту? Главный риск — что бригада «упростит» его на объекте.\n\nМы делаем строго по рабочке, а любые замены материалов согласуем с дизайнером. Иначе зачем платить за проект.\n\nДизайнеры, как часто ваши проекты портят на реализации?",
    "timestamp": "2026-11-30T13:06:50+0000",
    "topic_tag": "Ремонт",
-   "views": 101,
+   "views": 102,
    "likes": 10,
    "replies": 0,
    "reposts": 0,
@@ -91,9 +91,9 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgXcxB6iOb_",
    "text": "Строители, общий сбор! С какими проблемами чаще всего сталкиваетесь при общении с клиентами?",
    "timestamp": "2026-11-30T12:53:12+0000",
-   "views": 567,
+   "views": 568,
    "likes": 10,
-   "replies": 19,
+   "replies": 20,
    "reposts": 0,
    "quotes": 0,
    "shares": 0
@@ -644,7 +644,7 @@
       "end_time": "2026-11-30T08:00:00+0000"
      },
      {
-      "value": 744,
+      "value": 865,
       "end_time": "2026-12-01T08:00:00+0000"
      }
     ],
@@ -658,7 +658,7 @@
     "title": "followers_count",
     "description": "This is your total number of followers on Threads.",
     "total_value": {
-     "value": 39
+     "value": 40
     }
    },
    {
@@ -668,7 +668,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 183
+     "value": 184
     }
    },
    {
@@ -683,8 +683,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793712643&until=1794922243&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796131845&until=1797341445&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793714445&until=1794924045&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796133647&until=1797343247&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
