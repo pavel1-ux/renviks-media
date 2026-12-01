@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01 14:30",
+ "date": "2026-12-01 15:00",
  "posts": [
   {
    "id": "18101118077654161",
@@ -8,8 +8,8 @@
    "text": "Что вас больше всего раздражает в квартире после ремонта?\n\nУ нас в лидерах розетки не там, где нужно. Пишите свой вариант — соберём список, о чём думать заранее.",
    "timestamp": "2026-12-01T09:12:12+0000",
    "topic_tag": "Ремонт",
-   "views": 15,
-   "likes": 0,
+   "views": 19,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -22,7 +22,7 @@
    "text": "Проверка стен «под покраску» за минуту.\n\nВечером выключите свет и посветите фонариком телефона вдоль стены, почти касаясь её. Боковой свет покажет волны и следы шпателя, которые днём не видно.\n\nКраска дефекты не прячет — она их подчёркивает. Принимайте стены до покраски.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-01T07:55:02+0000",
    "topic_tag": "Ремонт",
-   "views": 38,
+   "views": 44,
    "likes": 6,
    "replies": 1,
    "reposts": 0,
@@ -36,7 +36,7 @@
    "text": "Ремонт в новостройке начинают не с выбора плитки, а с трёх вопросов:\n\n— где будет стоять мебель\n— где и какой нужен свет\n— сколько розеток и где\n\nВсё остальное — потом. Эти три вещи определяют черновой этап.",
    "timestamp": "2026-11-30T18:32:12+0000",
    "topic_tag": "Ремонт",
-   "views": 210,
+   "views": 215,
    "likes": 9,
    "replies": 8,
    "reposts": 0,
@@ -79,7 +79,7 @@
    "timestamp": "2026-11-30T12:53:12+0000",
    "views": 549,
    "likes": 9,
-   "replies": 15,
+   "replies": 16,
    "reposts": 0,
    "quotes": 0,
    "shares": 0
@@ -630,7 +630,7 @@
       "end_time": "2026-11-30T08:00:00+0000"
      },
      {
-      "value": 422,
+      "value": 510,
       "end_time": "2026-12-01T08:00:00+0000"
      }
     ],
@@ -654,7 +654,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 169
+     "value": 170
     }
    },
    {
@@ -664,13 +664,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 80
+     "value": 81
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793705446&until=1794915046&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796124648&until=1797334248&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793707242&until=1794916842&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796126444&until=1797336044&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
