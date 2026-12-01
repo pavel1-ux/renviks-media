@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01 19:00",
+ "date": "2026-12-01 19:30",
  "posts": [
   {
    "id": "18455178982132216",
@@ -8,7 +8,7 @@
    "text": "Ванная: 4 вещи, которые проверяют ДО плитки 👇",
    "timestamp": "2026-12-01T13:00:51+0000",
    "topic_tag": "Ремонт",
-   "views": 23,
+   "views": 25,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -22,7 +22,7 @@
    "text": "Что вас больше всего раздражает в квартире после ремонта?\n\nУ нас в лидерах розетки не там, где нужно. Пишите свой вариант — соберём список, о чём думать заранее.",
    "timestamp": "2026-12-01T09:12:12+0000",
    "topic_tag": "Ремонт",
-   "views": 34,
+   "views": 36,
    "likes": 2,
    "replies": 0,
    "reposts": 0,
@@ -36,7 +36,7 @@
    "text": "Проверка стен «под покраску» за минуту.\n\nВечером выключите свет и посветите фонариком телефона вдоль стены, почти касаясь её. Боковой свет покажет волны и следы шпателя, которые днём не видно.\n\nКраска дефекты не прячет — она их подчёркивает. Принимайте стены до покраски.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-01T07:55:02+0000",
    "topic_tag": "Ремонт",
-   "views": 48,
+   "views": 50,
    "likes": 7,
    "replies": 1,
    "reposts": 0,
@@ -50,7 +50,7 @@
    "text": "Ремонт в новостройке начинают не с выбора плитки, а с трёх вопросов:\n\n— где будет стоять мебель\n— где и какой нужен свет\n— сколько розеток и где\n\nВсё остальное — потом. Эти три вещи определяют черновой этап.",
    "timestamp": "2026-11-30T18:32:12+0000",
    "topic_tag": "Ремонт",
-   "views": 227,
+   "views": 230,
    "likes": 11,
    "replies": 9,
    "reposts": 0,
@@ -64,7 +64,7 @@
    "text": "Покажите фото ремонта, который вас бесит 👇\n\nКривой угол, щель у плинтуса, плитка «ступенькой» — подскажем, что можно исправить без большой переделки.",
    "timestamp": "2026-11-30T16:04:18+0000",
    "topic_tag": "Ремонт",
-   "views": 132,
+   "views": 133,
    "likes": 8,
    "replies": 0,
    "reposts": 0,
@@ -644,7 +644,7 @@
       "end_time": "2026-11-30T08:00:00+0000"
      },
      {
-      "value": 1356,
+      "value": 1558,
       "end_time": "2026-12-01T08:00:00+0000"
      }
     ],
@@ -683,8 +683,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793721647&until=1794931247&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796140849&until=1797350449&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793723441&until=1794933041&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796142643&until=1797352243&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
