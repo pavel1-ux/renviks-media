@@ -1,6 +1,20 @@
 {
- "date": "2026-12-02 21:30",
+ "date": "2026-12-02 22:00",
  "posts": [
+  {
+   "id": "18183016849442994",
+   "media_type": "TEXT_POST",
+   "permalink": "https://www.threads.com/@renviks.remont/post/DgdM_o1iTkx",
+   "text": "Почему смета «растёт» по ходу ремонта — 3 причины 👇",
+   "timestamp": "2026-12-02T18:30:58+0000",
+   "topic_tag": "Ремонт",
+   "views": 0,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
   {
    "id": "18121889543008014",
    "media_type": "CAROUSEL_ALBUM",
@@ -8,9 +22,9 @@
    "text": "Это наш объект в Москве. Сверху — спокойная кухня с треками.\nА под ней — то, что никто никогда не увидит: трассы в гофре по полу и шумоизоляция под стяжку.\n\nКрасивый ремонт держится на некрасивых фото. Листайте →",
    "timestamp": "2026-12-02T16:01:10+0000",
    "topic_tag": "Ремонт",
-   "views": 34,
-   "likes": 1,
-   "replies": 2,
+   "views": 37,
+   "likes": 2,
+   "replies": 4,
    "reposts": 0,
    "quotes": 0,
    "shares": 0
@@ -49,9 +63,9 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgcH_EKCJ-P",
    "text": "Строители, общий сбор! Успеваете сдать объекты до нового года?😄",
    "timestamp": "2026-12-02T08:27:49+0000",
-   "views": 474,
+   "views": 492,
    "likes": 7,
-   "replies": 23,
+   "replies": 24,
    "reposts": 0,
    "quotes": 0,
    "shares": 0
@@ -160,7 +174,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgXcxB6iOb_",
    "text": "Строители, общий сбор! С какими проблемами чаще всего сталкиваетесь при общении с клиентами?",
    "timestamp": "2026-11-30T12:53:12+0000",
-   "views": 582,
+   "views": 583,
    "likes": 11,
    "replies": 23,
    "reposts": 0,
@@ -700,7 +714,7 @@
       "end_time": "2026-12-01T08:00:00+0000"
      },
      {
-      "value": 1039,
+      "value": 1088,
       "end_time": "2026-12-02T08:00:00+0000"
      }
     ],
@@ -724,7 +738,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 230
+     "value": 232
     }
    },
    {
@@ -734,13 +748,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 140
+     "value": 143
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793817049&until=1795026649&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796236251&until=1797445851&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793818847&until=1795028447&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796238049&until=1797447649&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
