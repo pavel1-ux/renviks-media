@@ -1,6 +1,20 @@
 {
- "date": "2026-12-02 10:04",
+ "date": "2026-12-02 10:30",
  "posts": [
+  {
+   "id": "18165769972498863",
+   "media_type": "TEXT_POST",
+   "permalink": "https://www.threads.com/@renviks.remont/post/Dgb_vl2m7-E",
+   "text": "Тёплый пол под плиткой: решите заранее, где он нужен.\n\nДатчик, терморегулятор, отдельная линия в щите — всё это закладывается на черновом этапе. Добавить потом — значит снимать плитку.",
+   "timestamp": "2026-12-02T07:15:55+0000",
+   "topic_tag": "Ремонт",
+   "views": 0,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
   {
    "id": "18455178982132216",
    "media_type": "TEXT_POST",
@@ -9,7 +23,7 @@
    "timestamp": "2026-12-01T13:00:51+0000",
    "topic_tag": "Ремонт",
    "views": 39,
-   "likes": 1,
+   "likes": 2,
    "replies": 4,
    "reposts": 0,
    "quotes": 0,
@@ -644,7 +658,7 @@
       "end_time": "2026-11-30T08:00:00+0000"
      },
      {
-      "value": 3006,
+      "value": 3011,
       "end_time": "2026-12-01T08:00:00+0000"
      }
     ],
@@ -658,7 +672,7 @@
     "title": "followers_count",
     "description": "This is your total number of followers on Threads.",
     "total_value": {
-     "value": 46
+     "value": 47
     }
    },
    {
@@ -683,8 +697,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793775870&until=1794985470&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796195072&until=1797404672&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793777445&until=1794987045&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796196647&until=1797406247&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
