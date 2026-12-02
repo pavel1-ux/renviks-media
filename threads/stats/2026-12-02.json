@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02 13:30",
+ "date": "2026-12-02 14:00",
  "posts": [
   {
    "id": "18098114807168637",
@@ -8,8 +8,8 @@
    "text": "Так выглядит потолок до того, как его закроют.\nКаждая линия — в гофре, щиты собраны, всё подписано.\n\nЧерез месяц здесь будет ровный белый потолок, и этого никто не увидит. Поэтому мы фотографируем каждый скрытый этап и отдаём фото заказчику.\n\nВам показывали, что у вас под потолком?",
    "timestamp": "2026-12-02T10:00:50+0000",
    "topic_tag": "Ремонт",
-   "views": 0,
-   "likes": 2,
+   "views": 22,
+   "likes": 3,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -21,9 +21,9 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgcH_EKCJ-P",
    "text": "Строители, общий сбор! Успеваете сдать объекты до нового года?😄",
    "timestamp": "2026-12-02T08:27:49+0000",
-   "views": 196,
-   "likes": 4,
-   "replies": 10,
+   "views": 248,
+   "likes": 6,
+   "replies": 12,
    "reposts": 0,
    "quotes": 0,
    "shares": 0
@@ -35,8 +35,8 @@
    "text": "Тёплый пол под плиткой: решите заранее, где он нужен.\n\nДатчик, терморегулятор, отдельная линия в щите — всё это закладывается на черновом этапе. Добавить потом — значит снимать плитку.",
    "timestamp": "2026-12-02T07:15:55+0000",
    "topic_tag": "Ремонт",
-   "views": 59,
-   "likes": 2,
+   "views": 63,
+   "likes": 3,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -49,7 +49,7 @@
    "text": "Ванная: 4 вещи, которые проверяют ДО плитки 👇",
    "timestamp": "2026-12-01T13:00:51+0000",
    "topic_tag": "Ремонт",
-   "views": 41,
+   "views": 43,
    "likes": 3,
    "replies": 4,
    "reposts": 0,
@@ -77,7 +77,7 @@
    "text": "Проверка стен «под покраску» за минуту.\n\nВечером выключите свет и посветите фонариком телефона вдоль стены, почти касаясь её. Боковой свет покажет волны и следы шпателя, которые днём не видно.\n\nКраска дефекты не прячет — она их подчёркивает. Принимайте стены до покраски.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-01T07:55:02+0000",
    "topic_tag": "Ремонт",
-   "views": 63,
+   "views": 64,
    "likes": 9,
    "replies": 1,
    "reposts": 0,
@@ -132,7 +132,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgXcxB6iOb_",
    "text": "Строители, общий сбор! С какими проблемами чаще всего сталкиваетесь при общении с клиентами?",
    "timestamp": "2026-11-30T12:53:12+0000",
-   "views": 577,
+   "views": 579,
    "likes": 11,
    "replies": 23,
    "reposts": 0,
@@ -174,7 +174,7 @@
    "text": "Мы делаем ремонт квартир в Москве больше 10 лет.\n\nСпрашивайте в этой ветке что угодно про ремонт: смету, сроки, материалы, приёмку. Ответим каждому — честно и без продаж.",
    "timestamp": "2026-11-28T18:19:47+0000",
    "topic_tag": "Ремонт",
-   "views": 40,
+   "views": 41,
    "likes": 5,
    "replies": 0,
    "reposts": 0,
@@ -188,7 +188,7 @@
    "text": "На чём можно сэкономить в ремонте, а на чём нельзя 👇",
    "timestamp": "2026-11-28T15:47:09+0000",
    "topic_tag": "Ремонт",
-   "views": 12,
+   "views": 13,
    "likes": 4,
    "replies": 3,
    "reposts": 0,
@@ -685,7 +685,7 @@
       "end_time": "2026-12-01T08:00:00+0000"
      },
      {
-      "value": 406,
+      "value": 476,
       "end_time": "2026-12-02T08:00:00+0000"
      }
     ],
@@ -699,7 +699,7 @@
     "title": "followers_count",
     "description": "This is your total number of followers on Threads.",
     "total_value": {
-     "value": 50
+     "value": 53
     }
    },
    {
@@ -709,7 +709,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 212
+     "value": 218
     }
    },
    {
@@ -724,8 +724,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793788246&until=1794997846&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796207448&until=1797417048&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793790044&until=1794999644&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796209246&until=1797418846&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
