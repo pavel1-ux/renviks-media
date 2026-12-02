@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02 15:30",
+ "date": "2026-12-02 16:00",
  "posts": [
   {
    "id": "18098114807168637",
@@ -8,8 +8,8 @@
    "text": "Так выглядит потолок до того, как его закроют.\nКаждая линия — в гофре, щиты собраны, всё подписано.\n\nЧерез месяц здесь будет ровный белый потолок, и этого никто не увидит. Поэтому мы фотографируем каждый скрытый этап и отдаём фото заказчику.\n\nВам показывали, что у вас под потолком?",
    "timestamp": "2026-12-02T10:00:50+0000",
    "topic_tag": "Ремонт",
-   "views": 35,
-   "likes": 4,
+   "views": 36,
+   "likes": 5,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -21,8 +21,8 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgcH_EKCJ-P",
    "text": "Строители, общий сбор! Успеваете сдать объекты до нового года?😄",
    "timestamp": "2026-12-02T08:27:49+0000",
-   "views": 315,
-   "likes": 6,
+   "views": 340,
+   "likes": 7,
    "replies": 21,
    "reposts": 0,
    "quotes": 0,
@@ -160,7 +160,7 @@
    "text": "Почему ремонт затягивается? Чаще всего не из-за бригады, а из-за материалов.\n\nПлитку или двери заказали поздно — и бригада ждёт. Список материалов с датами заказа лучше составить до начала работ.\n\nУ вас что задерживалось сильнее всего?",
    "timestamp": "2026-11-30T07:33:44+0000",
    "topic_tag": "Ремонт",
-   "views": 82,
+   "views": 83,
    "likes": 5,
    "replies": 0,
    "reposts": 0,
@@ -606,19 +606,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "id": "18446446999135937",
-   "media_type": "TEXT_POST",
-   "permalink": "https://www.threads.com/@renviks.remont/post/Df4hHVXCIa9",
-   "text": "Привет, Threads. Мы РЕНВИКС — делаем ремонт квартир под ключ в Москве больше 10 лет.\n\nБудем писать то, что обычно не показывают: что скрыто под плиткой, где бригады экономят и почему смета растёт.\n\nЗадавайте вопросы про ваш ремонт — ответим каждому.",
-   "timestamp": "2026-11-18T12:34:45+0000",
-   "views": 56,
-   "likes": 1,
-   "replies": 1,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
   }
  ],
  "account": {
@@ -685,7 +672,7 @@
       "end_time": "2026-12-01T08:00:00+0000"
      },
      {
-      "value": 645,
+      "value": 690,
       "end_time": "2026-12-02T08:00:00+0000"
      }
     ],
@@ -699,7 +686,7 @@
     "title": "followers_count",
     "description": "This is your total number of followers on Threads.",
     "total_value": {
-     "value": 56
+     "value": 57
     }
    },
    {
@@ -724,8 +711,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793795443&until=1795005043&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796214645&until=1797424245&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793797249&until=1795006849&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796216451&until=1797426051&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
