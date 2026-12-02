@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03 00:30",
+ "date": "2026-12-03 01:00",
  "posts": [
   {
    "id": "17995335078072988",
@@ -7,9 +7,9 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgdfIe1CMEC",
    "text": "Риэлторы, есть тут? Давайте сотрудничать 🔥",
    "timestamp": "2026-12-02T21:09:19+0000",
-   "views": 0,
-   "likes": 0,
-   "replies": 0,
+   "views": 127,
+   "likes": 1,
+   "replies": 3,
    "reposts": 0,
    "quotes": 0,
    "shares": 0
@@ -21,7 +21,7 @@
    "text": "Почему смета «растёт» по ходу ремонта — 3 причины 👇",
    "timestamp": "2026-12-02T18:30:58+0000",
    "topic_tag": "Ремонт",
-   "views": 25,
+   "views": 28,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -35,7 +35,7 @@
    "text": "Это наш объект в Москве. Сверху — спокойная кухня с треками.\nА под ней — то, что никто никогда не увидит: трассы в гофре по полу и шумоизоляция под стяжку.\n\nКрасивый ремонт держится на некрасивых фото. Листайте →",
    "timestamp": "2026-12-02T16:01:10+0000",
    "topic_tag": "Ремонт",
-   "views": 39,
+   "views": 41,
    "likes": 2,
    "replies": 4,
    "reposts": 0,
@@ -76,9 +76,9 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgcH_EKCJ-P",
    "text": "Строители, общий сбор! Успеваете сдать объекты до нового года?😄",
    "timestamp": "2026-12-02T08:27:49+0000",
-   "views": 575,
+   "views": 579,
    "likes": 8,
-   "replies": 30,
+   "replies": 31,
    "reposts": 0,
    "quotes": 0,
    "shares": 0
@@ -648,19 +648,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "id": "18463165672126950",
-   "media_type": "TEXT_POST",
-   "permalink": "https://www.threads.com/@renviks.remont/post/Df5fZjaie3a",
-   "text": "Самая дорогая ошибка в ремонте — та, которую не видно.\n\nЭлектрику без гофры, плохую гидроизоляцию и стяжку без шумоизоляции закрывают чистовой отделкой. Через год переделка стоит дороже, чем весь черновой этап.\n\nПоэтому мы фотографируем каждый скрытый этап до того, как его закроют.",
-   "timestamp": "2026-11-18T21:39:07+0000",
-   "views": 182,
-   "likes": 1,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
   }
  ],
  "account": {
@@ -727,7 +714,7 @@
       "end_time": "2026-12-01T08:00:00+0000"
      },
      {
-      "value": 1311,
+      "value": 1515,
       "end_time": "2026-12-02T08:00:00+0000"
      }
     ],
@@ -741,7 +728,7 @@
     "title": "followers_count",
     "description": "This is your total number of followers on Threads.",
     "total_value": {
-     "value": 57
+     "value": 59
     }
    },
    {
@@ -751,7 +738,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 234
+     "value": 237
     }
    },
    {
@@ -761,13 +748,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 149
+     "value": 154
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793827847&until=1795037447&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796247049&until=1797456649&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793829648&until=1795039248&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796248850&until=1797458450&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
