@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03 01:00",
+ "date": "2026-12-03 01:25",
  "posts": [
   {
    "id": "17995335078072988",
@@ -7,7 +7,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgdfIe1CMEC",
    "text": "Риэлторы, есть тут? Давайте сотрудничать 🔥",
    "timestamp": "2026-12-02T21:09:19+0000",
-   "views": 127,
+   "views": 205,
    "likes": 1,
    "replies": 3,
    "reposts": 0,
@@ -21,7 +21,7 @@
    "text": "Почему смета «растёт» по ходу ремонта — 3 причины 👇",
    "timestamp": "2026-12-02T18:30:58+0000",
    "topic_tag": "Ремонт",
-   "views": 28,
+   "views": 31,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -35,7 +35,7 @@
    "text": "Это наш объект в Москве. Сверху — спокойная кухня с треками.\nА под ней — то, что никто никогда не увидит: трассы в гофре по полу и шумоизоляция под стяжку.\n\nКрасивый ремонт держится на некрасивых фото. Листайте →",
    "timestamp": "2026-12-02T16:01:10+0000",
    "topic_tag": "Ремонт",
-   "views": 41,
+   "views": 43,
    "likes": 2,
    "replies": 4,
    "reposts": 0,
@@ -49,7 +49,7 @@
    "text": "Плиточник говорит «готово». Проверьте 4 вещи, прежде чем подписывать приёмку: внешние углы, узкие полоски у стен, швы и розетки на стыках плиток.\n\nВсё видно за 30 секунд 👇",
    "timestamp": "2026-12-02T13:01:13+0000",
    "topic_tag": "Ремонт",
-   "views": 9,
+   "views": 11,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -63,7 +63,7 @@
    "text": "Так выглядит потолок до того, как его закроют.\nКаждая линия — в гофре, щиты собраны, всё подписано.\n\nЧерез месяц здесь будет ровный белый потолок, и этого никто не увидит. Поэтому мы фотографируем каждый скрытый этап и отдаём фото заказчику.\n\nВам показывали, что у вас под потолком?",
    "timestamp": "2026-12-02T10:00:50+0000",
    "topic_tag": "Ремонт",
-   "views": 41,
+   "views": 42,
    "likes": 5,
    "replies": 0,
    "reposts": 0,
@@ -76,7 +76,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgcH_EKCJ-P",
    "text": "Строители, общий сбор! Успеваете сдать объекты до нового года?😄",
    "timestamp": "2026-12-02T08:27:49+0000",
-   "views": 579,
+   "views": 587,
    "likes": 8,
    "replies": 31,
    "reposts": 0,
@@ -714,7 +714,7 @@
       "end_time": "2026-12-01T08:00:00+0000"
      },
      {
-      "value": 1515,
+      "value": 1590,
       "end_time": "2026-12-02T08:00:00+0000"
      }
     ],
@@ -753,8 +753,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793829648&until=1795039248&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796248850&until=1797458450&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793831150&until=1795040750&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796250352&until=1797459952&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
