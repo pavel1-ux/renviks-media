@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03 16:30",
+ "date": "2026-12-03 17:00",
  "posts": [
   {
    "id": "17939686293312775",
@@ -7,7 +7,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/Dge3aRUG_k6",
    "text": "Вы жили в квартире во время ремонта?",
    "timestamp": "2026-12-03T10:00:49+0000",
-   "views": 273,
+   "views": 280,
    "likes": 2,
    "replies": 0,
    "reposts": 0,
@@ -21,7 +21,7 @@
    "text": "Непопулярное мнение: делать ремонт «потом, по частям» обходится дороже, чем сразу.\n\nКаждый новый этап — это заново пыль, защита полов, вывоз мусора и риск испортить уже сделанное.\n\nСогласны или у вас был другой опыт?",
    "timestamp": "2026-12-03T07:15:48+0000",
    "topic_tag": "Ремонт",
-   "views": 57,
+   "views": 59,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -34,9 +34,9 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgdfIe1CMEC",
    "text": "Риэлторы, есть тут? Давайте сотрудничать 🔥",
    "timestamp": "2026-12-02T21:09:19+0000",
-   "views": 1674,
-   "likes": 23,
-   "replies": 46,
+   "views": 1700,
+   "likes": 24,
+   "replies": 47,
    "reposts": 0,
    "quotes": 0,
    "shares": 0
@@ -103,7 +103,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgcH_EKCJ-P",
    "text": "Строители, общий сбор! Успеваете сдать объекты до нового года?😄",
    "timestamp": "2026-12-02T08:27:49+0000",
-   "views": 702,
+   "views": 703,
    "likes": 8,
    "replies": 37,
    "reposts": 0,
@@ -715,7 +715,7 @@
       "end_time": "2026-12-02T08:00:00+0000"
      },
      {
-      "value": 1338,
+      "value": 1446,
       "end_time": "2026-12-03T08:00:00+0000"
      }
     ],
@@ -739,7 +739,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 250
+     "value": 251
     }
    },
    {
@@ -749,13 +749,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 206
+     "value": 208
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793885450&until=1795095050&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796304652&until=1797514252&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793887245&until=1795096845&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796306447&until=1797516047&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
