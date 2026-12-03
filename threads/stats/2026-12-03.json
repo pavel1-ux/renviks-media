@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03 14:00",
+ "date": "2026-12-03 14:30",
  "posts": [
   {
    "id": "17939686293312775",
@@ -7,8 +7,8 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/Dge3aRUG_k6",
    "text": "Вы жили в квартире во время ремонта?",
    "timestamp": "2026-12-03T10:00:49+0000",
-   "views": 167,
-   "likes": 1,
+   "views": 229,
+   "likes": 2,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -21,7 +21,7 @@
    "text": "Непопулярное мнение: делать ремонт «потом, по частям» обходится дороже, чем сразу.\n\nКаждый новый этап — это заново пыль, защита полов, вывоз мусора и риск испортить уже сделанное.\n\nСогласны или у вас был другой опыт?",
    "timestamp": "2026-12-03T07:15:48+0000",
    "topic_tag": "Ремонт",
-   "views": 53,
+   "views": 54,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -34,9 +34,9 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgdfIe1CMEC",
    "text": "Риэлторы, есть тут? Давайте сотрудничать 🔥",
    "timestamp": "2026-12-02T21:09:19+0000",
-   "views": 1524,
-   "likes": 22,
-   "replies": 42,
+   "views": 1554,
+   "likes": 23,
+   "replies": 43,
    "reposts": 0,
    "quotes": 0,
    "shares": 0
@@ -103,7 +103,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgcH_EKCJ-P",
    "text": "Строители, общий сбор! Успеваете сдать объекты до нового года?😄",
    "timestamp": "2026-12-02T08:27:49+0000",
-   "views": 696,
+   "views": 698,
    "likes": 8,
    "replies": 37,
    "reposts": 0,
@@ -649,19 +649,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "id": "18099324854125561",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.threads.com/@renviks.remont/post/Df6-DwACKJx",
-   "text": "Продолжаем работу 💪🏽",
-   "timestamp": "2026-11-19T11:26:08+0000",
-   "views": 230,
-   "likes": 3,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
   }
  ],
  "account": {
@@ -724,11 +711,11 @@
       "end_time": "2026-12-01T08:00:00+0000"
      },
      {
-      "value": 2912,
+      "value": 2913,
       "end_time": "2026-12-02T08:00:00+0000"
      },
      {
-      "value": 958,
+      "value": 1055,
       "end_time": "2026-12-03T08:00:00+0000"
      }
     ],
@@ -752,7 +739,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 248
+     "value": 249
     }
    },
    {
@@ -762,13 +749,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 201
+     "value": 202
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793876447&until=1795086047&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796295649&until=1797505249&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793878243&until=1795087843&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796297445&until=1797507045&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
