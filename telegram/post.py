@@ -12,7 +12,7 @@ import json, os, sys, urllib.request, urllib.parse
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-REPO_RAW = 'https://raw.githubusercontent.com/pavel1-ux/renviks-media/main/telegram/media/'
+REPO_RAW = 'https://renviks-pult.renviks-cc27d5.workers.dev/media/telegram/media/'  # медиа отдаёт пульт: репозиторий приватный
 TOKEN = os.environ['TG_BOT_TOKEN'].strip()
 CHAT = os.environ.get('TG_CHAT_ID', '@rrenviks').strip() or '@rrenviks'
 
