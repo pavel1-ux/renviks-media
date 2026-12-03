@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03 19:00",
+ "date": "2026-12-03 19:30",
  "posts": [
   {
    "id": "17939686293312775",
@@ -7,7 +7,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/Dge3aRUG_k6",
    "text": "Вы жили в квартире во время ремонта?",
    "timestamp": "2026-12-03T10:00:49+0000",
-   "views": 287,
+   "views": 292,
    "likes": 2,
    "replies": 0,
    "reposts": 0,
@@ -21,7 +21,7 @@
    "text": "Непопулярное мнение: делать ремонт «потом, по частям» обходится дороже, чем сразу.\n\nКаждый новый этап — это заново пыль, защита полов, вывоз мусора и риск испортить уже сделанное.\n\nСогласны или у вас был другой опыт?",
    "timestamp": "2026-12-03T07:15:48+0000",
    "topic_tag": "Ремонт",
-   "views": 61,
+   "views": 64,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -34,7 +34,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgdfIe1CMEC",
    "text": "Риэлторы, есть тут? Давайте сотрудничать 🔥",
    "timestamp": "2026-12-02T21:09:19+0000",
-   "views": 1810,
+   "views": 1843,
    "likes": 25,
    "replies": 56,
    "reposts": 0,
@@ -48,7 +48,7 @@
    "text": "Почему смета «растёт» по ходу ремонта — 3 причины 👇",
    "timestamp": "2026-12-02T18:30:58+0000",
    "topic_tag": "Ремонт",
-   "views": 64,
+   "views": 66,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -62,7 +62,7 @@
    "text": "Это наш объект в Москве. Сверху — спокойная кухня с треками.\nА под ней — то, что никто никогда не увидит: трассы в гофре по полу и шумоизоляция под стяжку.\n\nКрасивый ремонт держится на некрасивых фото. Листайте →",
    "timestamp": "2026-12-02T16:01:10+0000",
    "topic_tag": "Ремонт",
-   "views": 64,
+   "views": 66,
    "likes": 2,
    "replies": 4,
    "reposts": 0,
@@ -103,7 +103,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgcH_EKCJ-P",
    "text": "Строители, общий сбор! Успеваете сдать объекты до нового года?😄",
    "timestamp": "2026-12-02T08:27:49+0000",
-   "views": 704,
+   "views": 705,
    "likes": 8,
    "replies": 37,
    "reposts": 0,
@@ -284,7 +284,7 @@
    "text": "Почему мы не называем цену ремонта по телефону.\n\nСанузел с крупной плиткой и комната под покраску — это разные работы. Новостройка без отделки и вторичка с демонтажом — тоже.\n\nЧестная цена бывает только после осмотра и поэтапной сметы. Всё остальное — цифра, которая потом вырастет.",
    "timestamp": "2026-11-28T12:52:36+0000",
    "topic_tag": "Ремонт",
-   "views": 20,
+   "views": 21,
    "likes": 5,
    "replies": 0,
    "reposts": 0,
@@ -715,7 +715,7 @@
       "end_time": "2026-12-02T08:00:00+0000"
      },
      {
-      "value": 1807,
+      "value": 1951,
       "end_time": "2026-12-03T08:00:00+0000"
      }
     ],
@@ -739,7 +739,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 254
+     "value": 256
     }
    },
    {
@@ -749,13 +749,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 223
+     "value": 224
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793894455&until=1795104055&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796313657&until=1797523257&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793896255&until=1795105855&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796315457&until=1797525057&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
