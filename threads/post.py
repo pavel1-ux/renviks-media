@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 API = 'https://graph.threads.net/v1.0'
 TOKEN = os.environ['THREADS_TOKEN'].strip()
 USER = os.environ.get('THREADS_USER_ID', 'me').strip() or 'me'
-RAW = 'https://raw.githubusercontent.com/' + os.environ.get('GITHUB_REPOSITORY', 'pavel1-ux/renviks-media') + '/main/'
+RAW = 'https://renviks-pult.renviks-cc27d5.workers.dev/media/'  # медиа отдаёт пульт: репозиторий приватный
 DEFAULT_TOPIC = 'Ремонт'
 
 
