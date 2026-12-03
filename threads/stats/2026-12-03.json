@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03 18:30",
+ "date": "2026-12-03 19:00",
  "posts": [
   {
    "id": "17939686293312775",
@@ -21,7 +21,7 @@
    "text": "Непопулярное мнение: делать ремонт «потом, по частям» обходится дороже, чем сразу.\n\nКаждый новый этап — это заново пыль, защита полов, вывоз мусора и риск испортить уже сделанное.\n\nСогласны или у вас был другой опыт?",
    "timestamp": "2026-12-03T07:15:48+0000",
    "topic_tag": "Ремонт",
-   "views": 59,
+   "views": 61,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -34,9 +34,9 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgdfIe1CMEC",
    "text": "Риэлторы, есть тут? Давайте сотрудничать 🔥",
    "timestamp": "2026-12-02T21:09:19+0000",
-   "views": 1788,
+   "views": 1810,
    "likes": 25,
-   "replies": 55,
+   "replies": 56,
    "reposts": 0,
    "quotes": 0,
    "shares": 0
@@ -715,7 +715,7 @@
       "end_time": "2026-12-02T08:00:00+0000"
      },
      {
-      "value": 1725,
+      "value": 1807,
       "end_time": "2026-12-03T08:00:00+0000"
      }
     ],
@@ -739,7 +739,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 253
+     "value": 254
     }
    },
    {
@@ -754,8 +754,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793892649&until=1795102249&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796311851&until=1797521451&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793894455&until=1795104055&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796313657&until=1797523257&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
