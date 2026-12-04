@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04 14:30",
+ "date": "2026-12-04 15:00",
  "posts": [
   {
    "id": "17886089007627339",
@@ -7,7 +7,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DghcNe9lVRk",
    "text": "Что для вас главное при выборе бригады?",
    "timestamp": "2026-12-04T10:00:52+0000",
-   "views": 288,
+   "views": 295,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -61,7 +61,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgdfIe1CMEC",
    "text": "Риэлторы, есть тут? Давайте сотрудничать 🔥",
    "timestamp": "2026-12-02T21:09:19+0000",
-   "views": 2177,
+   "views": 2180,
    "likes": 28,
    "replies": 65,
    "reposts": 0,
@@ -650,32 +650,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "id": "18481598365115042",
-   "media_type": "TEXT_POST",
-   "permalink": "https://www.threads.com/@renviks.remont/post/Df9kMfUCEix",
-   "text": "Вопрос тем, кто уже сделал ремонт:\n\nчто бы вы сделали иначе, если бы начинали сначала?\n\nСоберём ответы в один пост — пусть другие не повторяют.",
-   "timestamp": "2026-11-20T11:37:52+0000",
-   "views": 17,
-   "likes": 1,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
-  },
-  {
-   "id": "18037421468671541",
-   "media_type": "TEXT_POST",
-   "permalink": "https://www.threads.com/@renviks.remont/post/Df9kEXRiM0U",
-   "text": "Самый частый вопрос: «А можно жить в квартире во время ремонта?»\n\nМожно, но недолго и не на всех этапах. Демонтаж, штробление и стяжка — это пыль, шум и запах. Лучше съехать хотя бы на черновой этап.\n\nА вы жили в квартире во время ремонта?",
-   "timestamp": "2026-11-20T11:36:45+0000",
-   "views": 89,
-   "likes": 1,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
   }
  ],
  "account": {
@@ -742,7 +716,7 @@
       "end_time": "2026-12-03T08:00:00+0000"
      },
      {
-      "value": 557,
+      "value": 578,
       "end_time": "2026-12-04T08:00:00+0000"
      }
     ],
@@ -781,8 +755,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793964644&until=1795174244&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796383846&until=1797593446&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793966453&until=1795176053&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796385655&until=1797595255&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
