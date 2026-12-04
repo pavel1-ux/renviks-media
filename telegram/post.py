@@ -31,6 +31,11 @@ def api(method, **params):
     return res
 
 
+def media_url(m):
+    """Имя файла → telegram/media/; путь с папкой (threads/media/x.jpg) — как есть."""
+    return (REPO_RAW.rsplit('telegram/media/', 1)[0] + m) if '/' in m else REPO_RAW + m
+
+
 def main():
     msk = datetime.now(timezone(timedelta(hours=3)))
     day = (sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] else msk.strftime('%Y-%m-%d'))
@@ -52,9 +57,11 @@ def main():
     elif kind == 'video':
         api('sendVideo', video=REPO_RAW + post['media'], caption=post.get('text', ''), supports_streaming='true', **common)
     elif kind == 'photo':
-        api('sendPhoto', photo=REPO_RAW + post['media'], caption=post.get('text', ''), **common)
+        sent = api('sendPhoto', photo=media_url(post['media']), caption=post.get('text', ''), **common)
     elif kind == 'poll':
-        if post.get('text'):
+        if post.get('media'):
+            api('sendPhoto', photo=media_url(post['media']), caption=post.get('text', ''), **common)
+        elif post.get('text'):
             api('sendMessage', text=post['text'], **common)
         api('sendPoll', chat_id=CHAT, question=post['question'], options=post['options'],
             is_anonymous='true', allows_multiple_answers='false')
