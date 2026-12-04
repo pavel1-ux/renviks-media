@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04 02:30",
+ "date": "2026-12-04 03:00",
  "posts": [
   {
    "id": "17939686293312775",
@@ -7,7 +7,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/Dge3aRUG_k6",
    "text": "Вы жили в квартире во время ремонта?",
    "timestamp": "2026-12-03T10:00:49+0000",
-   "views": 321,
+   "views": 323,
    "likes": 2,
    "replies": 0,
    "reposts": 0,
@@ -21,7 +21,7 @@
    "text": "Непопулярное мнение: делать ремонт «потом, по частям» обходится дороже, чем сразу.\n\nКаждый новый этап — это заново пыль, защита полов, вывоз мусора и риск испортить уже сделанное.\n\nСогласны или у вас был другой опыт?",
    "timestamp": "2026-12-03T07:15:48+0000",
    "topic_tag": "Ремонт",
-   "views": 80,
+   "views": 81,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -34,7 +34,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgdfIe1CMEC",
    "text": "Риэлторы, есть тут? Давайте сотрудничать 🔥",
    "timestamp": "2026-12-02T21:09:19+0000",
-   "views": 2107,
+   "views": 2108,
    "likes": 28,
    "replies": 63,
    "reposts": 0,
@@ -90,7 +90,7 @@
    "text": "Так выглядит потолок до того, как его закроют.\nКаждая линия — в гофре, щиты собраны, всё подписано.\n\nЧерез месяц здесь будет ровный белый потолок, и этого никто не увидит. Поэтому мы фотографируем каждый скрытый этап и отдаём фото заказчику.\n\nВам показывали, что у вас под потолком?",
    "timestamp": "2026-12-02T10:00:50+0000",
    "topic_tag": "Ремонт",
-   "views": 49,
+   "views": 50,
    "likes": 5,
    "replies": 0,
    "reposts": 0,
@@ -103,7 +103,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgcH_EKCJ-P",
    "text": "Строители, общий сбор! Успеваете сдать объекты до нового года?😄",
    "timestamp": "2026-12-02T08:27:49+0000",
-   "views": 711,
+   "views": 712,
    "likes": 8,
    "replies": 37,
    "reposts": 0,
@@ -117,7 +117,7 @@
    "text": "Тёплый пол под плиткой: решите заранее, где он нужен.\n\nДатчик, терморегулятор, отдельная линия в щите — всё это закладывается на черновом этапе. Добавить потом — значит снимать плитку.",
    "timestamp": "2026-12-02T07:15:55+0000",
    "topic_tag": "Ремонт",
-   "views": 70,
+   "views": 71,
    "likes": 3,
    "replies": 0,
    "reposts": 0,
@@ -131,7 +131,7 @@
    "text": "Ванная: 4 вещи, которые проверяют ДО плитки 👇",
    "timestamp": "2026-12-01T13:00:51+0000",
    "topic_tag": "Ремонт",
-   "views": 48,
+   "views": 49,
    "likes": 3,
    "replies": 4,
    "reposts": 0,
@@ -145,7 +145,7 @@
    "text": "Что вас больше всего раздражает в квартире после ремонта?\n\nУ нас в лидерах розетки не там, где нужно. Пишите свой вариант — соберём список, о чём думать заранее.",
    "timestamp": "2026-12-01T09:12:12+0000",
    "topic_tag": "Ремонт",
-   "views": 54,
+   "views": 55,
    "likes": 3,
    "replies": 0,
    "reposts": 0,
@@ -715,7 +715,7 @@
       "end_time": "2026-12-02T08:00:00+0000"
      },
      {
-      "value": 3152,
+      "value": 3166,
       "end_time": "2026-12-03T08:00:00+0000"
      }
     ],
@@ -754,8 +754,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793921444&until=1795131044&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796340646&until=1797550246&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793923247&until=1795132847&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796342449&until=1797552049&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
