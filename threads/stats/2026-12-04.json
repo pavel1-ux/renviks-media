@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04 18:30",
+ "date": "2026-12-04 19:00",
  "posts": [
   {
    "id": "17969943582217056",
@@ -8,7 +8,7 @@
    "text": "Розетка за диваном — классика ремонта.\n\nЧтобы её не было: расставьте мебель и технику на плане ДО черновой электрики. Электрик размечает точки по этому плану, а не «как обычно».\n\nПолчаса над планом — и годы без удлинителей.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-04T13:01:02+0000",
    "topic_tag": "Ремонт",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -21,7 +21,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DghcNe9lVRk",
    "text": "Что для вас главное при выборе бригады?",
    "timestamp": "2026-12-04T10:00:52+0000",
-   "views": 331,
+   "views": 345,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -35,7 +35,7 @@
    "text": "Почему мы не называем стоимость ремонта по телефону.\n\nПока не видели квартиру, не знаем главного: какие стены и полы, что с электрикой, что придётся переделывать за застройщиком. Цифра «на глаз» почти всегда потом растёт.\n\nПоэтому сначала осмотр — потом точная смета.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-04T07:15:49+0000",
    "topic_tag": "Ремонт",
-   "views": 19,
+   "views": 20,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -75,7 +75,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgdfIe1CMEC",
    "text": "Риэлторы, есть тут? Давайте сотрудничать 🔥",
    "timestamp": "2026-12-02T21:09:19+0000",
-   "views": 2195,
+   "views": 2197,
    "likes": 28,
    "replies": 65,
    "reposts": 0,
@@ -730,7 +730,7 @@
       "end_time": "2026-12-03T08:00:00+0000"
      },
      {
-      "value": 727,
+      "value": 763,
       "end_time": "2026-12-04T08:00:00+0000"
      }
     ],
@@ -754,7 +754,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 254
+     "value": 255
     }
    },
    {
@@ -764,13 +764,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 230
+     "value": 232
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793979053&until=1795188653&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796398255&until=1797607855&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1793980845&until=1795190445&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796400047&until=1797609647&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
