@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05 11:30",
+ "date": "2026-12-05 12:00",
  "posts": [
   {
    "id": "18114185546213934",
@@ -8,7 +8,7 @@
    "text": "Ремонт ванной по шагам — что идёт за чем 👇",
    "timestamp": "2026-12-05T07:15:48+0000",
    "topic_tag": "Ремонт",
-   "views": 9,
+   "views": 12,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -35,7 +35,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DghcNe9lVRk",
    "text": "Что для вас главное при выборе бригады?",
    "timestamp": "2026-12-04T10:00:52+0000",
-   "views": 509,
+   "views": 510,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -89,7 +89,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgdfIe1CMEC",
    "text": "Риэлторы, есть тут? Давайте сотрудничать 🔥",
    "timestamp": "2026-12-02T21:09:19+0000",
-   "views": 2238,
+   "views": 2241,
    "likes": 29,
    "replies": 65,
    "reposts": 0,
@@ -339,7 +339,7 @@
    "text": "Почему мы не называем цену ремонта по телефону.\n\nСанузел с крупной плиткой и комната под покраску — это разные работы. Новостройка без отделки и вторичка с демонтажом — тоже.\n\nЧестная цена бывает только после осмотра и поэтапной сметы. Всё остальное — цифра, которая потом вырастет.",
    "timestamp": "2026-11-28T12:52:36+0000",
    "topic_tag": "Ремонт",
-   "views": 22,
+   "views": 23,
    "likes": 5,
    "replies": 0,
    "reposts": 0,
@@ -726,11 +726,11 @@
       "end_time": "2026-12-03T08:00:00+0000"
      },
      {
-      "value": 1112,
+      "value": 1113,
       "end_time": "2026-12-04T08:00:00+0000"
      },
      {
-      "value": 8,
+      "value": 21,
       "end_time": "2026-12-05T08:00:00+0000"
      }
     ],
@@ -769,8 +769,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794040247&until=1795249847&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796459449&until=1797669049&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794042046&until=1795251646&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796461248&until=1797670848&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
