@@ -1,6 +1,20 @@
 {
- "date": "2026-12-05 13:00",
+ "date": "2026-12-05 13:30",
  "posts": [
+  {
+   "id": "18144239854626991",
+   "media_type": "TEXT_POST",
+   "permalink": "https://www.threads.com/@renviks.remont/post/DgkBAH2ICsj",
+   "text": "Какую ошибку в своём ремонте вы бы точно не повторили?\n\nСамые полезные ответы разберём отдельными постами.",
+   "timestamp": "2026-12-05T10:00:51+0000",
+   "topic_tag": "Ремонт",
+   "views": 5,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
   {
    "id": "18114185546213934",
    "media_type": "TEXT_POST",
@@ -8,7 +22,7 @@
    "text": "Ремонт ванной по шагам — что идёт за чем 👇",
    "timestamp": "2026-12-05T07:15:48+0000",
    "topic_tag": "Ремонт",
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -35,7 +49,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DghcNe9lVRk",
    "text": "Что для вас главное при выборе бригады?",
    "timestamp": "2026-12-04T10:00:52+0000",
-   "views": 513,
+   "views": 516,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -62,7 +76,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/Dge3aRUG_k6",
    "text": "Вы жили в квартире во время ремонта?",
    "timestamp": "2026-12-03T10:00:49+0000",
-   "views": 343,
+   "views": 344,
    "likes": 2,
    "replies": 0,
    "reposts": 0,
@@ -89,7 +103,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgdfIe1CMEC",
    "text": "Риэлторы, есть тут? Давайте сотрудничать 🔥",
    "timestamp": "2026-12-02T21:09:19+0000",
-   "views": 2242,
+   "views": 2244,
    "likes": 29,
    "replies": 65,
    "reposts": 0,
@@ -730,7 +744,7 @@
       "end_time": "2026-12-04T08:00:00+0000"
      },
      {
-      "value": 38,
+      "value": 48,
       "end_time": "2026-12-05T08:00:00+0000"
      }
     ],
@@ -769,8 +783,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794045644&until=1795255244&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796464846&until=1797674446&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794047442&until=1795257042&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796466644&until=1797676244&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
