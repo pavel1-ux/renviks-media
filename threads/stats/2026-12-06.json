@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06 11:00",
+ "date": "2026-12-06 11:30",
  "posts": [
   {
    "id": "18134540419696720",
@@ -8,7 +8,7 @@
    "text": "Соседи снизу слышат ваши шаги? Чаще всего дело в стяжке.\n\nЕсли стяжка касается стен, звук обходит шумоизоляцию. Поэтому по периметру нужна демпферная лента, а под стяжкой — мат и плёнка с проклеенными швами.\n\nИсправить это можно только до стяжки.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-05T13:00:49+0000",
    "topic_tag": "Ремонт",
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -117,7 +117,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgdfIe1CMEC",
    "text": "Риэлторы, есть тут? Давайте сотрудничать 🔥",
    "timestamp": "2026-12-02T21:09:19+0000",
-   "views": 2246,
+   "views": 2247,
    "likes": 29,
    "replies": 65,
    "reposts": 0,
@@ -741,11 +741,11 @@
       "end_time": "2026-12-04T08:00:00+0000"
      },
      {
-      "value": 120,
+      "value": 121,
       "end_time": "2026-12-05T08:00:00+0000"
      },
      {
-      "value": 0,
+      "value": 2,
       "end_time": "2026-12-06T08:00:00+0000"
      }
     ],
@@ -784,8 +784,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794124843&until=1795334443&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796544045&until=1797753645&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794126641&until=1795336241&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796545843&until=1797755443&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
