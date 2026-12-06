@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06 20:30",
+ "date": "2026-12-06 21:00",
  "posts": [
   {
    "id": "18134540419696720",
@@ -173,7 +173,7 @@
    "text": "Так выглядит потолок до того, как его закроют.\nКаждая линия — в гофре, щиты собраны, всё подписано.\n\nЧерез месяц здесь будет ровный белый потолок, и этого никто не увидит. Поэтому мы фотографируем каждый скрытый этап и отдаём фото заказчику.\n\nВам показывали, что у вас под потолком?",
    "timestamp": "2026-12-02T10:00:50+0000",
    "topic_tag": "Ремонт",
-   "views": 57,
+   "views": 58,
    "likes": 5,
    "replies": 0,
    "reposts": 0,
@@ -186,7 +186,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DgcH_EKCJ-P",
    "text": "Строители, общий сбор! Успеваете сдать объекты до нового года?😄",
    "timestamp": "2026-12-02T08:27:49+0000",
-   "views": 721,
+   "views": 722,
    "likes": 8,
    "replies": 37,
    "reposts": 0,
@@ -214,7 +214,7 @@
    "text": "Ванная: 4 вещи, которые проверяют ДО плитки 👇",
    "timestamp": "2026-12-01T13:00:51+0000",
    "topic_tag": "Ремонт",
-   "views": 52,
+   "views": 53,
    "likes": 3,
    "replies": 4,
    "reposts": 0,
@@ -745,7 +745,7 @@
       "end_time": "2026-12-05T08:00:00+0000"
      },
      {
-      "value": 50,
+      "value": 51,
       "end_time": "2026-12-06T08:00:00+0000"
      }
     ],
@@ -784,8 +784,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794159050&until=1795368650&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796578252&until=1797787852&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794160840&until=1795370440&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796580042&until=1797789642&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
