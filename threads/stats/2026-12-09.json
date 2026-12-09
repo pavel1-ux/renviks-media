@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09 21:30",
+ "date": "2026-12-09 22:00",
  "posts": [
   {
    "id": "18105071981436956",
@@ -63,7 +63,7 @@
    "text": "Розетка за диваном — классика ремонта.\n\nЧтобы её не было: расставьте мебель и технику на плане ДО черновой электрики. Электрик размечает точки по этому плану, а не «как обычно».\n\nПолчаса над планом — и годы без удлинителей.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-04T13:01:02+0000",
    "topic_tag": "Ремонт",
-   "views": 22,
+   "views": 23,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -76,7 +76,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/DghcNe9lVRk",
    "text": "Что для вас главное при выборе бригады?",
    "timestamp": "2026-12-04T10:00:52+0000",
-   "views": 525,
+   "views": 526,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -103,7 +103,7 @@
    "permalink": "https://www.threads.com/@renviks.remont/post/Dge3aRUG_k6",
    "text": "Вы жили в квартире во время ремонта?",
    "timestamp": "2026-12-03T10:00:49+0000",
-   "views": 347,
+   "views": 348,
    "likes": 2,
    "replies": 0,
    "reposts": 0,
@@ -117,7 +117,7 @@
    "text": "Непопулярное мнение: делать ремонт «потом, по частям» обходится дороже, чем сразу.\n\nКаждый новый этап — это заново пыль, защита полов, вывоз мусора и риск испортить уже сделанное.\n\nСогласны или у вас был другой опыт?",
    "timestamp": "2026-12-03T07:15:48+0000",
    "topic_tag": "Ремонт",
-   "views": 93,
+   "views": 94,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -619,7 +619,7 @@
       "end_time": "2026-12-08T08:00:00+0000"
      },
      {
-      "value": 114,
+      "value": 135,
       "end_time": "2026-12-09T08:00:00+0000"
      }
     ],
@@ -633,7 +633,7 @@
     "title": "followers_count",
     "description": "This is your total number of followers on Threads.",
     "total_value": {
-     "value": 75
+     "value": 76
     }
    },
    {
@@ -658,8 +658,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794421841&until=1795631441&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796841043&until=1798050643&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794423642&until=1795633242&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796842844&until=1798052444&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
