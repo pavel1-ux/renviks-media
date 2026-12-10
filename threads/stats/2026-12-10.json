@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10 21:00",
+ "date": "2026-12-10 21:30",
  "posts": [
   {
    "id": "18105071981436956",
@@ -497,20 +497,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "id": "18181490551444240",
-   "media_type": "TEXT_POST",
-   "permalink": "https://www.threads.com/@renviks.remont/post/DgNvQbmCQdo",
-   "text": "На приёмку ремонта возьмите зарядку для телефона. Подключите её к розетке над столешницей и попробуйте поставить рядом чайник. Обоим хватает места?\n\nПотом откройте дверцы шкафов и выдвиньте ящики до конца. Иногда ручка упирается в стену или один ящик мешает соседнему. Такие вещи проще заметить, когда пользуешься кухней как обычно.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
-   "timestamp": "2026-11-26T18:22:30+0000",
-   "topic_tag": "Ремонт",
-   "views": 13,
-   "likes": 2,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
   }
  ],
  "account": {
@@ -616,8 +602,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794506442&until=1795716042&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796925644&until=1798135244&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794508244&until=1795717844&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796927446&until=1798137046&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
