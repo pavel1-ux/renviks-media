@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11 10:30",
+ "date": "2026-12-11 11:00",
  "posts": [
   {
    "id": "18105071981436956",
@@ -493,10 +493,6 @@
     "period": "day",
     "values": [
      {
-      "value": 2587,
-      "end_time": "2026-11-26T08:00:00+0000"
-     },
-     {
       "value": 1487,
       "end_time": "2026-11-27T08:00:00+0000"
      },
@@ -551,6 +547,10 @@
      {
       "value": 48,
       "end_time": "2026-12-10T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-12-11T08:00:00+0000"
      }
     ],
     "title": "views",
@@ -573,7 +573,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 217
+     "value": 216
     }
    },
    {
@@ -588,8 +588,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794555038&until=1795764638&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796974240&until=1798183840&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794556839&until=1795766439&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796976041&until=1798185641&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
