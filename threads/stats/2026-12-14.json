@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14 07:30",
+ "date": "2026-12-14 08:00",
  "posts": [
   {
    "id": "18105071981436956",
@@ -347,6 +347,6 @@
   }
  ],
  "account": {
-  "error": "{\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A3kdLl-sOKlNscLzT_BfNVL\"}}"
+  "error": "{\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"Ah7h6joPO21ISUxzSUS53er\"}}"
  }
 }
