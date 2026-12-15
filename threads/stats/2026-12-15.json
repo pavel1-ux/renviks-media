@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15 14:00",
+ "date": "2026-12-15 14:30",
  "posts": [
   {
    "id": "17921791122263527",
@@ -8,7 +8,7 @@
    "text": "Без чего вы не представляете кухню после ремонта?",
    "timestamp": "2026-12-15T06:30:50+0000",
    "topic_tag": "Ремонт",
-   "views": 27,
+   "views": 28,
    "likes": 0,
    "replies": 9,
    "reposts": 0,
@@ -22,7 +22,7 @@
    "text": "Какой этап ремонта вы бы проверили лично, даже если доверяете бригаде?",
    "timestamp": "2026-12-14T18:13:54+0000",
    "topic_tag": "Ремонт",
-   "views": 47,
+   "views": 48,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -327,7 +327,7 @@
       "end_time": "2026-12-14T08:00:00+0000"
      },
      {
-      "value": 33,
+      "value": 37,
       "end_time": "2026-12-15T08:00:00+0000"
      }
     ],
@@ -366,8 +366,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794913242&until=1796122842&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797332444&until=1798542044&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794915041&until=1796124641&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797334243&until=1798543843&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
