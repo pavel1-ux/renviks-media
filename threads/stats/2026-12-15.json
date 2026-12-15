@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15 12:00",
+ "date": "2026-12-15 12:30",
  "posts": [
   {
    "id": "17921791122263527",
@@ -8,9 +8,9 @@
    "text": "Без чего вы не представляете кухню после ремонта?",
    "timestamp": "2026-12-15T06:30:50+0000",
    "topic_tag": "Ремонт",
-   "views": 19,
+   "views": 21,
    "likes": 0,
-   "replies": 3,
+   "replies": 4,
    "reposts": 0,
    "quotes": 0,
    "shares": 0
@@ -261,20 +261,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "id": "18101118077654161",
-   "media_type": "TEXT_POST",
-   "permalink": "https://www.threads.com/@renviks.remont/post/DgZoQXSEYBX",
-   "text": "Что вас больше всего раздражает в квартире после ремонта?\n\nУ нас в лидерах розетки не там, где нужно. Пишите свой вариант — соберём список, о чём думать заранее.",
-   "timestamp": "2026-12-01T09:12:12+0000",
-   "topic_tag": "Ремонт",
-   "views": 59,
-   "likes": 3,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
   }
  ],
  "account": {
@@ -341,7 +327,7 @@
       "end_time": "2026-12-14T08:00:00+0000"
      },
      {
-      "value": 8,
+      "value": 14,
       "end_time": "2026-12-15T08:00:00+0000"
      }
     ],
@@ -365,7 +351,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 104
+     "value": 105
     }
    },
    {
@@ -375,13 +361,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 180
+     "value": 182
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794906048&until=1796115648&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797325250&until=1798534850&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794907840&until=1796117440&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797327042&until=1798536642&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
