@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16 11:00",
+ "date": "2026-12-16 11:30",
  "posts": [
   {
    "id": "18139163983780108",
@@ -8,7 +8,7 @@
    "text": "Кто планирует ремонт квартиры в новом году? Что для вас сейчас самое непонятное: с чего начать, как выбрать бригаду или как всё успеть?",
    "timestamp": "2026-12-16T07:12:49+0000",
    "topic_tag": "Ремонт",
-   "views": 185,
+   "views": 228,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -262,19 +262,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "id": "17947799355380189",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.threads.com/@renviks.remont/post/DgcH_EKCJ-P",
-   "text": "Строители, общий сбор! Успеваете сдать объекты до нового года?😄",
-   "timestamp": "2026-12-02T08:27:49+0000",
-   "views": 727,
-   "likes": 8,
-   "replies": 37,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
   }
  ],
  "account": {
@@ -337,11 +324,11 @@
       "end_time": "2026-12-14T08:00:00+0000"
      },
      {
-      "value": 379,
+      "value": 393,
       "end_time": "2026-12-15T08:00:00+0000"
      },
      {
-      "value": 0,
+      "value": 24,
       "end_time": "2026-12-16T08:00:00+0000"
      }
     ],
@@ -375,13 +362,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 89
+     "value": 91
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794988842&until=1796198442&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797408044&until=1798617644&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1794990640&until=1796200240&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797409842&until=1798619442&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
