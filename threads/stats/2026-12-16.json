@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16 16:00",
+ "date": "2026-12-16 16:30",
  "posts": [
   {
    "id": "18076554362782247",
@@ -22,7 +22,7 @@
    "text": "Кто планирует ремонт квартиры в новом году? Что для вас сейчас самое непонятное: с чего начать, как выбрать бригаду или как всё успеть?",
    "timestamp": "2026-12-16T07:12:49+0000",
    "topic_tag": "Ремонт",
-   "views": 302,
+   "views": 305,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -248,20 +248,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "id": "18111941717363137",
-   "media_type": "VIDEO",
-   "permalink": "https://www.threads.com/@renviks.remont/post/DgcnOKrqOQ3",
-   "text": "Плиточник говорит «готово». Проверьте 4 вещи, прежде чем подписывать приёмку: внешние углы, узкие полоски у стен, швы и розетки на стыках плиток.\n\nВсё видно за 30 секунд 👇",
-   "timestamp": "2026-12-02T13:01:13+0000",
-   "topic_tag": "Ремонт",
-   "views": 29,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
   }
  ],
  "account": {
@@ -328,7 +314,7 @@
       "end_time": "2026-12-15T08:00:00+0000"
      },
      {
-      "value": 113,
+      "value": 115,
       "end_time": "2026-12-16T08:00:00+0000"
      }
     ],
@@ -367,8 +353,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795006842&until=1796216442&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797426044&until=1798635644&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795008643&until=1796218243&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797427845&until=1798637445&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
