@@ -1,6 +1,20 @@
 {
- "date": "2026-12-16 20:30",
+ "date": "2026-12-16 21:00",
  "posts": [
+  {
+   "id": "18124863073988457",
+   "media_type": "TEXT_POST",
+   "permalink": "https://www.threads.com/@renviks.remont/post/DhBKRjyFEGv",
+   "text": "Приёмка потолка за пару минут: включите фонарик на телефоне и посветите вдоль потолка сбоку. При обычном свете всё кажется ровным, а при боковом видны волны, бугры и стыки. Нашли — фиксируйте замечания до подписания акта.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
+   "timestamp": "2026-12-16T17:39:51+0000",
+   "topic_tag": "Ремонт",
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
   {
    "id": "18076554362782247",
    "media_type": "TEXT_POST",
@@ -8,7 +22,7 @@
    "text": "Непопулярное мнение: гарантия без фото скрытых работ мало что значит. Если что-то случилось в стене или в полу, без фото непонятно, как там всё сделано. Мы фотографируем каждый скрытый этап и даём гарантию 3 года. Одно без другого работает хуже.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-16T09:56:56+0000",
    "topic_tag": "Ремонт",
-   "views": 24,
+   "views": 25,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -22,7 +36,7 @@
    "text": "Кто планирует ремонт квартиры в новом году? Что для вас сейчас самое непонятное: с чего начать, как выбрать бригаду или как всё успеть?",
    "timestamp": "2026-12-16T07:12:49+0000",
    "topic_tag": "Ремонт",
-   "views": 313,
+   "views": 318,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -300,7 +314,7 @@
       "end_time": "2026-12-15T08:00:00+0000"
      },
      {
-      "value": 130,
+      "value": 147,
       "end_time": "2026-12-16T08:00:00+0000"
      }
     ],
@@ -334,13 +348,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 92
+     "value": 93
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795023052&until=1796232652&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797442254&until=1798651854&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795024854&until=1796234454&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797444056&until=1798653656&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
