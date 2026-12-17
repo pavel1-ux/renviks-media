@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18 02:00",
+ "date": "2026-12-18 02:30",
  "posts": [
   {
    "id": "18028458509942843",
@@ -8,7 +8,7 @@
    "text": "Что скрыто под отделкой и почему это важнее плитки 🧵",
    "timestamp": "2026-12-17T18:10:57+0000",
    "topic_tag": "Ремонт",
-   "views": 198,
+   "views": 199,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -36,7 +36,7 @@
    "text": "Свет на кухне: что выбираете?",
    "timestamp": "2026-12-17T08:06:48+0000",
    "topic_tag": "Ремонт",
-   "views": 12,
+   "views": 13,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -64,7 +64,7 @@
    "text": "Непопулярное мнение: гарантия без фото скрытых работ мало что значит. Если что-то случилось в стене или в полу, без фото непонятно, как там всё сделано. Мы фотографируем каждый скрытый этап и даём гарантию 3 года. Одно без другого работает хуже.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-16T09:56:56+0000",
    "topic_tag": "Ремонт",
-   "views": 29,
+   "views": 30,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -175,7 +175,7 @@
    "text": "Какую ошибку в своём ремонте вы бы точно не повторили?\n\nСамые полезные ответы разберём отдельными постами.",
    "timestamp": "2026-12-05T10:00:51+0000",
    "topic_tag": "Ремонт",
-   "views": 32,
+   "views": 33,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -302,7 +302,7 @@
       "end_time": "2026-12-16T08:00:00+0000"
      },
      {
-      "value": 308,
+      "value": 312,
       "end_time": "2026-12-17T08:00:00+0000"
      }
     ],
@@ -341,8 +341,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795129243&until=1796338843&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797548445&until=1798758045&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795131042&until=1796340642&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797550244&until=1798759844&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
