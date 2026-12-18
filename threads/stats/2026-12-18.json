@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18 14:30",
+ "date": "2026-12-18 15:00",
  "posts": [
   {
    "id": "17923194519556216",
@@ -8,7 +8,7 @@
    "text": "Честно: сколько раз в неделю вы ездили на объект во время ремонта? И помогало ли это?",
    "timestamp": "2026-12-18T07:26:52+0000",
    "topic_tag": "Ремонт",
-   "views": 54,
+   "views": 57,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -22,7 +22,7 @@
    "text": "Что скрыто под отделкой и почему это важнее плитки 🧵",
    "timestamp": "2026-12-17T18:10:57+0000",
    "topic_tag": "Ремонт",
-   "views": 210,
+   "views": 211,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -289,7 +289,7 @@
       "end_time": "2026-12-17T08:00:00+0000"
      },
      {
-      "value": 37,
+      "value": 40,
       "end_time": "2026-12-18T08:00:00+0000"
      }
     ],
@@ -328,8 +328,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795174245&until=1796383845&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797593447&until=1798803047&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795176040&until=1796385640&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797595242&until=1798804842&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
