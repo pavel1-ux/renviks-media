@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18 15:30",
+ "date": "2026-12-18 16:00",
  "posts": [
   {
    "id": "18347332195262186",
@@ -8,7 +8,7 @@
    "text": "Как должны выглядеть фото скрытых работ, чтобы от них был толк:\n— общий план стены или пола, а не один провод крупно\n— в кадре углы, окна, двери, чтобы было к чему привязаться\n— каждая стена отдельно\n— снято до закрытия, а не «по памяти»\n\nЕсли бригада не снимает скрытые этапы, попросите. Это нормальная просьба.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-18T12:11:06+0000",
    "topic_tag": "Ремонт",
-   "views": 0,
+   "views": 10,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -303,7 +303,7 @@
       "end_time": "2026-12-17T08:00:00+0000"
      },
      {
-      "value": 43,
+      "value": 50,
       "end_time": "2026-12-18T08:00:00+0000"
      }
     ],
@@ -342,8 +342,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795177852&until=1796387452&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797597054&until=1798806654&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795179649&until=1796389249&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797598851&until=1798808451&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
