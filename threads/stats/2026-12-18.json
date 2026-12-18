@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18 11:31",
+ "date": "2026-12-18 12:00",
  "posts": [
   {
    "id": "17923194519556216",
@@ -8,7 +8,7 @@
    "text": "Честно: сколько раз в неделю вы ездили на объект во время ремонта? И помогало ли это?",
    "timestamp": "2026-12-18T07:26:52+0000",
    "topic_tag": "Ремонт",
-   "views": 36,
+   "views": 46,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -22,7 +22,7 @@
    "text": "Что скрыто под отделкой и почему это важнее плитки 🧵",
    "timestamp": "2026-12-17T18:10:57+0000",
    "topic_tag": "Ремонт",
-   "views": 207,
+   "views": 209,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -36,7 +36,7 @@
    "text": "Приняли ремонт, открыли электрощит, а там автоматы без подписей. Знакомо?\n\nПеред подписанием акта проверьте: каждый автомат подписан, мощная техника на отдельных линиях, на мокрых зонах есть защита от утечки, схема щита осталась у вас.\n\nЧерез год скажете себе спасибо.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-17T11:47:07+0000",
    "topic_tag": "Ремонт",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -50,7 +50,7 @@
    "text": "Свет на кухне: что выбираете?",
    "timestamp": "2026-12-17T08:06:48+0000",
    "topic_tag": "Ремонт",
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -64,7 +64,7 @@
    "text": "Приёмка потолка за пару минут: включите фонарик на телефоне и посветите вдоль потолка сбоку. При обычном свете всё кажется ровным, а при боковом видны волны, бугры и стыки. Нашли — фиксируйте замечания до подписания акта.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-16T17:39:51+0000",
    "topic_tag": "Ремонт",
-   "views": 59,
+   "views": 60,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -78,7 +78,7 @@
    "text": "Непопулярное мнение: гарантия без фото скрытых работ мало что значит. Если что-то случилось в стене или в полу, без фото непонятно, как там всё сделано. Мы фотографируем каждый скрытый этап и даём гарантию 3 года. Одно без другого работает хуже.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-16T09:56:56+0000",
    "topic_tag": "Ремонт",
-   "views": 30,
+   "views": 31,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -92,7 +92,7 @@
    "text": "Кто планирует ремонт квартиры в новом году? Что для вас сейчас самое непонятное: с чего начать, как выбрать бригаду или как всё успеть?",
    "timestamp": "2026-12-16T07:12:49+0000",
    "topic_tag": "Ремонт",
-   "views": 356,
+   "views": 357,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
@@ -106,7 +106,7 @@
    "text": "Ошибки ремонта, которые проявляются не сразу 👇",
    "timestamp": "2026-12-15T17:05:49+0000",
    "topic_tag": "Ремонт",
-   "views": 51,
+   "views": 52,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -120,7 +120,7 @@
    "text": "Кухня до черновых работ. Проверьте, что вы уже знаете:\n— где мойка и посудомойка (под них нужны выводы воды и канализации)\n— где вытяжка и как пойдёт её короб\n— где духовка и варочная панель (им нужны отдельные линии электрики)\nБез проекта кухни бригаде остаётся угадывать.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-15T12:09:47+0000",
    "topic_tag": "Ремонт",
-   "views": 43,
+   "views": 44,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -302,7 +302,7 @@
       "end_time": "2026-12-17T08:00:00+0000"
      },
      {
-      "value": 11,
+      "value": 31,
       "end_time": "2026-12-18T08:00:00+0000"
      }
     ],
@@ -336,13 +336,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 41
+     "value": 42
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795163471&until=1796373071&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797582673&until=1798792273&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795165246&until=1796374846&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797584448&until=1798794048&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
