@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22 00:30",
+ "date": "2026-12-22 01:00",
  "posts": [
   {
    "id": "17933202261186090",
@@ -8,7 +8,7 @@
    "text": "Непопулярное мнение: ремонт надо начинать не с мудборда в Pinterest, а со списка: где розетки, где свет, где техника.\n\nБез этого красивая картинка превращается в удлинители по всей квартире.\n\nСкажите, что я не прав 🙂",
    "timestamp": "2026-12-21T17:27:54+0000",
    "topic_tag": "Ремонт",
-   "views": 81,
+   "views": 82,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
@@ -22,7 +22,7 @@
    "text": "Пока стены не закрыты гипсокартоном, подумайте о закладных:\n— под телевизор\n— под карнизы и шторы\n— под навесные шкафы на кухне\n— под тяжёлые полки и зеркала\n\nНа голый ГКЛ тяжёлое не повесить. На черновом этапе закладная — мелочь, а потом это спокойствие.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-21T09:55:52+0000",
    "topic_tag": "Ремонт",
-   "views": 18,
+   "views": 19,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -345,7 +345,7 @@
       "end_time": "2026-12-20T08:00:00+0000"
      },
      {
-      "value": 156,
+      "value": 158,
       "end_time": "2026-12-21T08:00:00+0000"
      }
     ],
@@ -384,8 +384,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795469445&until=1796679045&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797888647&until=1799098247&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795471249&until=1796680849&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797890451&until=1799100051&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
