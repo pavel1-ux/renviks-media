@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21 23:01",
+ "date": "2026-12-21 23:30",
  "posts": [
   {
    "id": "17933202261186090",
@@ -8,7 +8,7 @@
    "text": "Непопулярное мнение: ремонт надо начинать не с мудборда в Pinterest, а со списка: где розетки, где свет, где техника.\n\nБез этого красивая картинка превращается в удлинители по всей квартире.\n\nСкажите, что я не прав 🙂",
    "timestamp": "2026-12-21T17:27:54+0000",
    "topic_tag": "Ремонт",
-   "views": 78,
+   "views": 79,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
@@ -50,7 +50,7 @@
    "text": "Как выбрать бригаду: три вещи, которые стоит проверить первыми 👇",
    "timestamp": "2026-12-19T16:17:51+0000",
    "topic_tag": "Ремонт",
-   "views": 25,
+   "views": 26,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -345,7 +345,7 @@
       "end_time": "2026-12-20T08:00:00+0000"
      },
      {
-      "value": 141,
+      "value": 144,
       "end_time": "2026-12-21T08:00:00+0000"
      }
     ],
@@ -384,8 +384,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795464059&until=1796673659&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797883261&until=1799092861&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795465856&until=1796675456&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797885058&until=1799094658&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
