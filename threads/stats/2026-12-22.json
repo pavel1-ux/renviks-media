@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22 00:00",
+ "date": "2026-12-22 00:30",
  "posts": [
   {
    "id": "17933202261186090",
@@ -8,7 +8,7 @@
    "text": "Непопулярное мнение: ремонт надо начинать не с мудборда в Pinterest, а со списка: где розетки, где свет, где техника.\n\nБез этого красивая картинка превращается в удлинители по всей квартире.\n\nСкажите, что я не прав 🙂",
    "timestamp": "2026-12-21T17:27:54+0000",
    "topic_tag": "Ремонт",
-   "views": 80,
+   "views": 81,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
@@ -36,7 +36,7 @@
    "text": "Вопрос к тем, кто уже прошёл через ремонт: принимали работы сами или звали технадзор? Что в итоге нашли?",
    "timestamp": "2026-12-21T06:56:53+0000",
    "topic_tag": "Ремонт",
-   "views": 112,
+   "views": 114,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -78,7 +78,7 @@
    "text": "Потолок в квартире: какой вариант ваш?",
    "timestamp": "2026-12-19T06:30:54+0000",
    "topic_tag": "Ремонт",
-   "views": 15,
+   "views": 16,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -190,7 +190,7 @@
    "text": "Непопулярное мнение: гарантия без фото скрытых работ мало что значит. Если что-то случилось в стене или в полу, без фото непонятно, как там всё сделано. Мы фотографируем каждый скрытый этап и даём гарантию 3 года. Одно без другого работает хуже.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-16T09:56:56+0000",
    "topic_tag": "Ремонт",
-   "views": 33,
+   "views": 34,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -345,7 +345,7 @@
       "end_time": "2026-12-20T08:00:00+0000"
      },
      {
-      "value": 152,
+      "value": 156,
       "end_time": "2026-12-21T08:00:00+0000"
      }
     ],
@@ -384,8 +384,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795467654&until=1796677254&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797886856&until=1799096456&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795469445&until=1796679045&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797888647&until=1799098247&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
