@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22 10:30",
+ "date": "2026-12-22 11:00",
  "posts": [
   {
    "id": "18012762330008608",
@@ -8,7 +8,7 @@
    "text": "Что в ремонте выбирать сложнее всего?",
    "timestamp": "2026-12-22T06:21:53+0000",
    "topic_tag": "Ремонт",
-   "views": 16,
+   "views": 18,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -303,10 +303,6 @@
     "period": "day",
     "values": [
      {
-      "value": 49,
-      "end_time": "2026-12-07T08:00:00+0000"
-     },
-     {
       "value": 495,
       "end_time": "2026-12-08T08:00:00+0000"
      },
@@ -359,8 +355,12 @@
       "end_time": "2026-12-20T08:00:00+0000"
      },
      {
-      "value": 185,
+      "value": 187,
       "end_time": "2026-12-21T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-12-22T08:00:00+0000"
      }
     ],
     "title": "views",
@@ -383,7 +383,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 10
+     "value": 8
     }
    },
    {
@@ -393,13 +393,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 55
+     "value": 47
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795505445&until=1796715045&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797924647&until=1799134247&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795507247&until=1796716847&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1797926449&until=1799136049&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
