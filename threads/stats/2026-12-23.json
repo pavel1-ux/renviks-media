@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23 18:30",
+ "date": "2026-12-23 19:00",
  "posts": [
   {
    "id": "18188767432381980",
@@ -78,7 +78,7 @@
    "text": "Непопулярное мнение: ремонт надо начинать не с мудборда в Pinterest, а со списка: где розетки, где свет, где техника.\n\nБез этого красивая картинка превращается в удлинители по всей квартире.\n\nСкажите, что я не прав 🙂",
    "timestamp": "2026-12-21T17:27:54+0000",
    "topic_tag": "Ремонт",
-   "views": 85,
+   "views": 86,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -402,7 +402,7 @@
       "end_time": "2026-12-22T08:00:00+0000"
      },
      {
-      "value": 29,
+      "value": 31,
       "end_time": "2026-12-23T08:00:00+0000"
      }
     ],
@@ -441,8 +441,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795620649&until=1796830249&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798039851&until=1799249451&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795622453&until=1796832053&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798041655&until=1799251255&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
