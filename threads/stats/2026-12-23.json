@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23 20:00",
+ "date": "2026-12-23 20:30",
  "posts": [
   {
    "id": "17925365091542624",
@@ -8,7 +8,7 @@
    "text": "Непопулярное мнение: во вторичке главное не отделка, а то, что за ней.\n\nСтарая проводка, стояки, кривые стены всплывают при демонтаже. Поэтому честно дать точную смету по вторичке без осмотра квартиры нельзя.\n\nКто сталкивался с сюрпризами после демонтажа?",
    "timestamp": "2026-12-23T16:41:54+0000",
    "topic_tag": "Ремонт",
-   "views": 0,
+   "views": 17,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -416,7 +416,7 @@
       "end_time": "2026-12-22T08:00:00+0000"
      },
      {
-      "value": 37,
+      "value": 55,
       "end_time": "2026-12-23T08:00:00+0000"
      }
     ],
@@ -455,8 +455,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795626050&until=1796835650&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798045252&until=1799254852&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795627848&until=1796837448&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798047050&until=1799256650&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
