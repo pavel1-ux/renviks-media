@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26 00:30",
+ "date": "2026-12-26 01:00",
  "posts": [
   {
    "id": "17925365091542624",
@@ -162,7 +162,7 @@
    "text": "Потолок в квартире: какой вариант ваш?",
    "timestamp": "2026-12-19T06:30:54+0000",
    "topic_tag": "Ремонт",
-   "views": 19,
+   "views": 20,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -274,7 +274,7 @@
    "text": "Непопулярное мнение: гарантия без фото скрытых работ мало что значит. Если что-то случилось в стене или в полу, без фото непонятно, как там всё сделано. Мы фотографируем каждый скрытый этап и даём гарантию 3 года. Одно без другого работает хуже.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-16T09:56:56+0000",
    "topic_tag": "Ремонт",
-   "views": 34,
+   "views": 35,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -416,7 +416,7 @@
       "end_time": "2026-12-24T08:00:00+0000"
      },
      {
-      "value": 12,
+      "value": 14,
       "end_time": "2026-12-25T08:00:00+0000"
      }
     ],
@@ -455,8 +455,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795815048&until=1797024648&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798234250&until=1799443850&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795816854&until=1797026454&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798236056&until=1799445656&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
