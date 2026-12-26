@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26 04:30",
+ "date": "2026-12-26 05:00",
  "posts": [
   {
    "id": "17925365091542624",
@@ -416,7 +416,7 @@
       "end_time": "2026-12-24T08:00:00+0000"
      },
      {
-      "value": 14,
+      "value": 15,
       "end_time": "2026-12-25T08:00:00+0000"
      }
     ],
@@ -455,8 +455,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795829455&until=1797039055&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798248657&until=1799458257&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795831247&until=1797040847&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798250449&until=1799460049&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
