@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26 10:30",
+ "date": "2026-12-26 11:00",
  "posts": [
   {
    "id": "17925365091542624",
@@ -8,7 +8,7 @@
    "text": "Непопулярное мнение: во вторичке главное не отделка, а то, что за ней.\n\nСтарая проводка, стояки, кривые стены всплывают при демонтаже. Поэтому честно дать точную смету по вторичке без осмотра квартиры нельзя.\n\nКто сталкивался с сюрпризами после демонтажа?",
    "timestamp": "2026-12-23T16:41:54+0000",
    "topic_tag": "Ремонт",
-   "views": 37,
+   "views": 38,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -22,7 +22,7 @@
    "text": "Планируете ремонт после праздников? Что можно сделать уже сейчас:\n— решить, где будет стоять мебель\n— составить список техники, особенно встроенной\n— продумать свет по зонам\n— понять, где нужно хранение\n— собрать фото того, что нравится\n\nС таким списком смета получается точнее, а решения не приходится принимать на ходу.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-23T12:03:53+0000",
    "topic_tag": "Ремонт",
-   "views": 16,
+   "views": 17,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -360,10 +360,6 @@
     "period": "day",
     "values": [
      {
-      "value": 41,
-      "end_time": "2026-12-11T08:00:00+0000"
-     },
-     {
       "value": 19,
       "end_time": "2026-12-12T08:00:00+0000"
      },
@@ -416,8 +412,12 @@
       "end_time": "2026-12-24T08:00:00+0000"
      },
      {
-      "value": 16,
+      "value": 18,
       "end_time": "2026-12-25T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-12-26T08:00:00+0000"
      }
     ],
     "title": "views",
@@ -455,8 +455,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795851048&until=1797060648&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798270250&until=1799479850&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1795852843&until=1797062443&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798272045&until=1799481645&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
