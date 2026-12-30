@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30 06:00",
+ "date": "2026-12-30 06:30",
  "posts": [
   {
    "id": "17925365091542624",
@@ -149,7 +149,7 @@
    "timestamp": "2026-12-19T10:03:00+0000",
    "topic_tag": "Ремонт",
    "views": 19,
-   "likes": 0,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -163,7 +163,7 @@
    "timestamp": "2026-12-19T06:30:54+0000",
    "topic_tag": "Ремонт",
    "views": 21,
-   "likes": 0,
+   "likes": 2,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -219,7 +219,7 @@
    "timestamp": "2026-12-17T18:10:57+0000",
    "topic_tag": "Ремонт",
    "views": 212,
-   "likes": 0,
+   "likes": 1,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
@@ -275,7 +275,7 @@
    "timestamp": "2026-12-16T09:56:56+0000",
    "topic_tag": "Ремонт",
    "views": 36,
-   "likes": 0,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
    "quotes": 0,
@@ -289,7 +289,7 @@
    "timestamp": "2026-12-16T07:12:49+0000",
    "topic_tag": "Ремонт",
    "views": 361,
-   "likes": 0,
+   "likes": 1,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
@@ -399,8 +399,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796180447&until=1797390047&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798599649&until=1799809249&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796182246&until=1797391846&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798601448&until=1799811048&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
