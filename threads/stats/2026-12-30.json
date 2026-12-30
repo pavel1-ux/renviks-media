@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30 10:30",
+ "date": "2026-12-30 11:00",
  "posts": [
   {
    "id": "17925365091542624",
@@ -8,7 +8,7 @@
    "text": "Непопулярное мнение: во вторичке главное не отделка, а то, что за ней.\n\nСтарая проводка, стояки, кривые стены всплывают при демонтаже. Поэтому честно дать точную смету по вторичке без осмотра квартиры нельзя.\n\nКто сталкивался с сюрпризами после демонтажа?",
    "timestamp": "2026-12-23T16:41:54+0000",
    "topic_tag": "Ремонт",
-   "views": 41,
+   "views": 42,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -290,10 +290,6 @@
     "period": "day",
     "values": [
      {
-      "value": 393,
-      "end_time": "2026-12-15T08:00:00+0000"
-     },
-     {
       "value": 242,
       "end_time": "2026-12-16T08:00:00+0000"
      },
@@ -346,8 +342,12 @@
       "end_time": "2026-12-28T08:00:00+0000"
      },
      {
-      "value": 7,
+      "value": 9,
       "end_time": "2026-12-29T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-12-30T08:00:00+0000"
      }
     ],
     "title": "views",
@@ -370,7 +370,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 6
+     "value": 5
     }
    },
    {
@@ -380,13 +380,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 25
+     "value": 22
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796196642&until=1797406242&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798615844&until=1799825444&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796198443&until=1797408043&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798617645&until=1799827245&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
