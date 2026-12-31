@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31 14:30",
+ "date": "2026-12-31 15:00",
  "posts": [
   {
    "id": "18040748999671340",
@@ -8,7 +8,7 @@
    "text": "Строители, отделочники, прорабы! Какой объект этого года запомнился больше всего и почему?\n\nСамое странное пожелание заказчика тоже принимается 😄",
    "timestamp": "2026-12-31T09:56:50+0000",
    "topic_tag": "Ремонт",
-   "views": 105,
+   "views": 111,
    "likes": 2,
    "replies": 0,
    "reposts": 0,
@@ -22,7 +22,7 @@
    "text": "Каким был ваш ремонт в этом году?",
    "timestamp": "2026-12-31T06:53:07+0000",
    "topic_tag": "Ремонт",
-   "views": 40,
+   "views": 42,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -252,20 +252,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "id": "18149341174580403",
-   "media_type": "TEXT_POST",
-   "permalink": "https://www.threads.com/@renviks.remont/post/DhDGs9km14J",
-   "text": "Приняли ремонт, открыли электрощит, а там автоматы без подписей. Знакомо?\n\nПеред подписанием акта проверьте: каждый автомат подписан, мощная техника на отдельных линиях, на мокрых зонах есть защита от утечки, схема щита осталась у вас.\n\nЧерез год скажете себе спасибо.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
-   "timestamp": "2026-12-17T11:47:07+0000",
-   "topic_tag": "Ремонт",
-   "views": 12,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
   }
  ],
  "account": {
@@ -332,7 +318,7 @@
       "end_time": "2026-12-30T08:00:00+0000"
      },
      {
-      "value": 109,
+      "value": 115,
       "end_time": "2026-12-31T08:00:00+0000"
      }
     ],
@@ -356,7 +342,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 4
+     "value": 6
     }
    },
    {
@@ -371,8 +357,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796297444&until=1797507044&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798716646&until=1799926246&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796299244&until=1797508844&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798718446&until=1799928046&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
