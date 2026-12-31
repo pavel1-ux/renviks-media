@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31 18:00",
+ "date": "2026-12-31 18:30",
  "posts": [
   {
    "id": "18040788551667227",
@@ -8,7 +8,7 @@
    "text": "Всем, кто встречает Новый год среди коробок и мешков со смесью: это тоже запомнится 🎄\n\nС наступающим! Пусть ремонт в новом году закончится в срок, а розетки окажутся там, где нужны.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-31T14:41:52+0000",
    "topic_tag": "Ремонт",
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -332,7 +332,7 @@
       "end_time": "2026-12-30T08:00:00+0000"
      },
      {
-      "value": 121,
+      "value": 127,
       "end_time": "2026-12-31T08:00:00+0000"
      }
     ],
@@ -371,8 +371,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796310043&until=1797519643&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798729245&until=1799938845&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796311848&until=1797521448&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798731050&until=1799940650&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
