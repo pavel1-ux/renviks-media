@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01 10:30",
+ "date": "2027-01-01 11:00",
  "posts": [
   {
    "id": "18443542171149670",
@@ -8,7 +8,7 @@
    "text": "Гости разошлись. Чего в квартире не хватило больше всего: розеток, стульев, места на кухне или тишины?",
    "timestamp": "2027-01-01T06:42:46+0000",
    "topic_tag": "Ремонт",
-   "views": 158,
+   "views": 178,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -22,7 +22,7 @@
    "text": "Всем, кто встречает Новый год среди коробок и мешков со смесью: это тоже запомнится 🎄\n\nС наступающим! Пусть ремонт в новом году закончится в срок, а розетки окажутся там, где нужны.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-31T14:41:52+0000",
    "topic_tag": "Ремонт",
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -36,7 +36,7 @@
    "text": "Строители, отделочники, прорабы! Какой объект этого года запомнился больше всего и почему?\n\nСамое странное пожелание заказчика тоже принимается 😄",
    "timestamp": "2026-12-31T09:56:50+0000",
    "topic_tag": "Ремонт",
-   "views": 132,
+   "views": 134,
    "likes": 2,
    "replies": 1,
    "reposts": 0,
@@ -148,7 +148,7 @@
    "text": "Непопулярное мнение: ремонт надо начинать не с мудборда в Pinterest, а со списка: где розетки, где свет, где техника.\n\nБез этого красивая картинка превращается в удлинители по всей квартире.\n\nСкажите, что я не прав 🙂",
    "timestamp": "2026-12-21T17:27:54+0000",
    "topic_tag": "Ремонт",
-   "views": 86,
+   "views": 87,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -162,7 +162,7 @@
    "text": "Пока стены не закрыты гипсокартоном, подумайте о закладных:\n— под телевизор\n— под карнизы и шторы\n— под навесные шкафы на кухне\n— под тяжёлые полки и зеркала\n\nНа голый ГКЛ тяжёлое не повесить. На черновом этапе закладная — мелочь, а потом это спокойствие.\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
    "timestamp": "2026-12-21T09:55:52+0000",
    "topic_tag": "Ремонт",
-   "views": 21,
+   "views": 22,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -176,7 +176,7 @@
    "text": "Вопрос к тем, кто уже прошёл через ремонт: принимали работы сами или звали технадзор? Что в итоге нашли?",
    "timestamp": "2026-12-21T06:56:53+0000",
    "topic_tag": "Ремонт",
-   "views": 129,
+   "views": 130,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -190,7 +190,7 @@
    "text": "Как выбрать бригаду: три вещи, которые стоит проверить первыми 👇",
    "timestamp": "2026-12-19T16:17:51+0000",
    "topic_tag": "Ремонт",
-   "views": 26,
+   "views": 27,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -218,7 +218,7 @@
    "text": "Потолок в квартире: какой вариант ваш?",
    "timestamp": "2026-12-19T06:30:54+0000",
    "topic_tag": "Ремонт",
-   "views": 21,
+   "views": 22,
    "likes": 2,
    "replies": 0,
    "reposts": 0,
@@ -261,10 +261,6 @@
     "name": "views",
     "period": "day",
     "values": [
-     {
-      "value": 357,
-      "end_time": "2026-12-17T08:00:00+0000"
-     },
      {
       "value": 106,
       "end_time": "2026-12-18T08:00:00+0000"
@@ -318,8 +314,12 @@
       "end_time": "2026-12-30T08:00:00+0000"
      },
      {
-      "value": 318,
+      "value": 344,
       "end_time": "2026-12-31T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2027-01-01T08:00:00+0000"
      }
     ],
     "title": "views",
@@ -357,8 +357,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796369440&until=1797579040&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798788642&until=1799998242&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796371241&until=1797580841&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798790443&until=1800000043&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
