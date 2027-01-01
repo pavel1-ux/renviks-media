@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01 20:30",
+ "date": "2027-01-01 21:00",
  "posts": [
   {
    "id": "18162599938525107",
@@ -8,7 +8,7 @@
    "text": "Что в квартире поменяли бы первым?",
    "timestamp": "2027-01-01T15:52:58+0000",
    "topic_tag": "Ремонт",
-   "views": 51,
+   "views": 53,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -22,7 +22,7 @@
    "text": "Пока праздники свежи в памяти, запишите, что в квартире было неудобно: где темно, где тесно, куда тянули удлинитель.\n\nПеред ремонтом такой список полезнее любой подборки интерьеров.",
    "timestamp": "2027-01-01T11:28:51+0000",
    "topic_tag": "Ремонт",
-   "views": 56,
+   "views": 57,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
@@ -318,7 +318,7 @@
       "end_time": "2026-12-31T08:00:00+0000"
      },
      {
-      "value": 151,
+      "value": 155,
       "end_time": "2027-01-01T08:00:00+0000"
      }
     ],
@@ -357,8 +357,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796405442&until=1797615042&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798824644&until=1800034244&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796407241&until=1797616841&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798826443&until=1800036043&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
