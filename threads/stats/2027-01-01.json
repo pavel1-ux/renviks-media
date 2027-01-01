@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01 11:30",
+ "date": "2027-01-01 12:00",
  "posts": [
   {
    "id": "18443542171149670",
@@ -8,7 +8,7 @@
    "text": "Гости разошлись. Чего в квартире не хватило больше всего: розеток, стульев, места на кухне или тишины?",
    "timestamp": "2027-01-01T06:42:46+0000",
    "topic_tag": "Ремонт",
-   "views": 182,
+   "views": 189,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -36,7 +36,7 @@
    "text": "Строители, отделочники, прорабы! Какой объект этого года запомнился больше всего и почему?\n\nСамое странное пожелание заказчика тоже принимается 😄",
    "timestamp": "2026-12-31T09:56:50+0000",
    "topic_tag": "Ремонт",
-   "views": 134,
+   "views": 135,
    "likes": 2,
    "replies": 1,
    "reposts": 0,
@@ -318,7 +318,7 @@
       "end_time": "2026-12-31T08:00:00+0000"
      },
      {
-      "value": 4,
+      "value": 7,
       "end_time": "2027-01-01T08:00:00+0000"
      }
     ],
@@ -357,8 +357,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796373039&until=1797582639&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798792241&until=1800001841&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796374840&until=1797584440&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798794042&until=1800003642&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
