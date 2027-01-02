@@ -1,6 +1,20 @@
 {
- "date": "2027-01-02 13:00",
+ "date": "2027-01-02 13:30",
  "posts": [
+  {
+   "id": "18045163409896865",
+   "media_type": "TEXT_POST",
+   "permalink": "https://www.threads.com/@renviks.remont/post/DhsIDsvFnnF",
+   "text": "Как подготовиться к ремонту за один вечер 👇",
+   "timestamp": "2027-01-02T10:07:49+0000",
+   "topic_tag": "Ремонт",
+   "views": 0,
+   "likes": 0,
+   "replies": 3,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0
+  },
   {
    "id": "18197823628406320",
    "media_type": "TEXT_POST",
@@ -8,7 +22,7 @@
    "text": "Дизайнеры интерьеров, вы тут? Что бригады чаще всего меняют в ваших проектах без спроса?\n\nМы делаем ремонт по готовым проектам в Москве, будем рады познакомиться.",
    "timestamp": "2027-01-02T06:32:08+0000",
    "topic_tag": "Ремонт",
-   "views": 182,
+   "views": 190,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
@@ -238,20 +252,6 @@
    "reposts": 0,
    "quotes": 0,
    "shares": 0
-  },
-  {
-   "id": "18481012369142462",
-   "media_type": "TEXT_POST",
-   "permalink": "https://www.threads.com/@renviks.remont/post/DhIEYKrkch4",
-   "text": "Хотите треки в потолке, как на картинках? Решите до старта:\n• где будут стол, диван, остров (свет идёт от мебели)\n• длину и форму линий\n• где спрятать блок питания и как к нему подобраться\n• какие группы включаются отдельно\n\nНиша в ГКЛ делается на черновом этапе. Потом её уже не «добавишь».\n\nПланируете ремонт? Будем рады помочь — напишите нам: @renviks_moscow",
-   "timestamp": "2026-12-19T10:03:00+0000",
-   "topic_tag": "Ремонт",
-   "views": 19,
-   "likes": 1,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0
   }
  ],
  "account": {
@@ -318,7 +318,7 @@
       "end_time": "2027-01-01T08:00:00+0000"
      },
      {
-      "value": 20,
+      "value": 28,
       "end_time": "2027-01-02T08:00:00+0000"
      }
     ],
@@ -352,13 +352,13 @@
     "title": "replies",
     "description": "The number of replies on your posts.",
     "total_value": {
-     "value": 24
+     "value": 25
     }
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796464845&until=1797674445&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798884047&until=1800093647&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796466649&until=1797676249&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798885851&until=1800095451&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
