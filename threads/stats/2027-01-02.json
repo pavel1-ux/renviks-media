@@ -1,5 +1,5 @@
 {
- "date": "2027-01-02 10:30",
+ "date": "2027-01-02 11:00",
  "posts": [
   {
    "id": "18197823628406320",
@@ -8,7 +8,7 @@
    "text": "Дизайнеры интерьеров, вы тут? Что бригады чаще всего меняют в ваших проектах без спроса?\n\nМы делаем ремонт по готовым проектам в Москве, будем рады познакомиться.",
    "timestamp": "2027-01-02T06:32:08+0000",
    "topic_tag": "Ремонт",
-   "views": 138,
+   "views": 166,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -22,7 +22,7 @@
    "text": "Что в квартире поменяли бы первым?",
    "timestamp": "2027-01-01T15:52:58+0000",
    "topic_tag": "Ремонт",
-   "views": 57,
+   "views": 60,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -262,10 +262,6 @@
     "period": "day",
     "values": [
      {
-      "value": 106,
-      "end_time": "2026-12-18T08:00:00+0000"
-     },
-     {
       "value": 77,
       "end_time": "2026-12-19T08:00:00+0000"
      },
@@ -318,8 +314,12 @@
       "end_time": "2026-12-31T08:00:00+0000"
      },
      {
-      "value": 338,
+      "value": 344,
       "end_time": "2027-01-01T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2027-01-02T08:00:00+0000"
      }
     ],
     "title": "views",
@@ -342,7 +342,7 @@
     "title": "likes",
     "description": "The number of likes on your posts.",
     "total_value": {
-     "value": 7
+     "value": 5
     }
    },
    {
@@ -357,8 +357,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796455839&until=1797665439&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798875041&until=1800084641&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796457640&until=1797667240&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798876842&until=1800086442&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
