@@ -1,5 +1,5 @@
 {
- "date": "2027-01-02 11:00",
+ "date": "2027-01-02 11:30",
  "posts": [
   {
    "id": "18197823628406320",
@@ -8,7 +8,7 @@
    "text": "Дизайнеры интерьеров, вы тут? Что бригады чаще всего меняют в ваших проектах без спроса?\n\nМы делаем ремонт по готовым проектам в Москве, будем рады познакомиться.",
    "timestamp": "2027-01-02T06:32:08+0000",
    "topic_tag": "Ремонт",
-   "views": 166,
+   "views": 172,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -314,11 +314,11 @@
       "end_time": "2026-12-31T08:00:00+0000"
      },
      {
-      "value": 344,
+      "value": 346,
       "end_time": "2027-01-01T08:00:00+0000"
      },
      {
-      "value": 0,
+      "value": 4,
       "end_time": "2027-01-02T08:00:00+0000"
      }
     ],
@@ -357,8 +357,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796457640&until=1797667240&metric=views%2Cfollowers_count%2Clikes%2Creplies",
-   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798876842&until=1800086442&metric=views%2Cfollowers_count%2Clikes%2Creplies"
+   "previous": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1796459441&until=1797669041&metric=views%2Cfollowers_count%2Clikes%2Creplies",
+   "next": "https://graph.threads.net/v1.0/17841472429090666/threads_insights?access_token=THAASZAe5QssORBYmFVbUgwbDhRdWpXYmpFeUptZAjNWNmxTTC1sdHJEel8yM21TZATFjRXFaZA25ETXp2aU9oc3kwcDN3a2syYmJGdHF0YVd0ZA3BhTmNWZAVFPS3d6VFZArOUNBNV9qc0xmSzZASWVpGWmJXRm00d0Q3cWRqV0xJTFI3S0MtY2ZAPYjFOMURkaEg0ZAm8ZD&since=1798878643&until=1800088243&metric=views%2Cfollowers_count%2Clikes%2Creplies"
   }
  }
 }
